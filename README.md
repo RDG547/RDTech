@@ -14,7 +14,7 @@ Site institucional estático para `rdtech.dev.br`, preparado para deploy na Verc
 - `termos/index.html`: termos de uso do site.
 - `robots.txt` e `sitemap.xml`: indexação.
 - `.well-known/security.txt`: contato público para assuntos de segurança.
-- `assets/rdtech-technology-workspace.webp`: imagem principal otimizada para carregamento rápido, com PNG como fallback.
+- `assets/rdtech-technology-workspace.webp`: imagem principal otimizada para carregamento rápido, com JPEG como fallback.
 - `assets/rdtech-icon.png`: ícone oficial da empresa, gerado a partir da imagem do perfil RD Tech.
 - `assets/carro-das-delicias-icon.png`: ícone oficial do aplicativo Carro das Delícias usado na página do produto.
 - `vercel.json`: URLs limpas, barras finais e headers básicos de segurança.
@@ -25,7 +25,7 @@ Site institucional estático para `rdtech.dev.br`, preparado para deploy na Verc
 2. Configure o domínio `rdtech.dev.br` no projeto.
 3. Configure também `www.rdtech.dev.br`, se quiser aceitar o subdomínio `www`.
 4. Use os registros DNS exibidos pela própria Vercel no painel do domínio.
-5. Aguarde a propagação e confirme que `https://rdtech.dev.br/` abre com HTTPS.
+5. Aguarde a propagação e confirme que `https://www.rdtech.dev.br/` abre com HTTPS.
 
 Este projeto não depende de build. A Vercel deve servir os arquivos estáticos diretamente.
 
@@ -41,7 +41,7 @@ Recomendado:
 
 Alternativa:
 
-- Se preferir uma propriedade de **prefixo de URL**, use `https://rdtech.dev.br/`.
+- Se preferir uma propriedade de **prefixo de URL**, use `https://www.rdtech.dev.br/`.
 - O Google pode oferecer uma meta tag HTML. Nesse caso, cole a tag exata no `<head>` de `index.html`, no ponto marcado pelo comentário de Search Console.
 
 ## Validacao no Google Play Console
@@ -49,7 +49,7 @@ Alternativa:
 Depois que o domínio estiver verificado no Search Console:
 
 1. No Play Console, abra **Detalhes da conta**.
-2. Informe `https://rdtech.dev.br/` como site principal da organização.
+2. Informe `https://www.rdtech.dev.br/` como site principal da organização.
 3. Envie o pedido de verificação.
 4. Aprove a solicitação no Search Console com o mesmo usuário proprietário da propriedade.
 
