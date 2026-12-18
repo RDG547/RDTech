@@ -4,8 +4,11 @@ Site institucional estático para `rdtech.dev.br`, preparado para deploy na Verc
 
 ## Estrutura
 
-- `index.html`: página principal da RDTech.
-- `produtos/carro-das-delicias/index.html`: página pública do aplicativo Carro das Delícias como produto da RDTech.
+- `index.html`: página principal da RDTech com o catálogo em `/#produtos`.
+- As páginas de Quantum Player, Carro das Delícias, Verso, Mundo da Informática, GOVRP, Hardware Diagnostics e AutoTEC Plus ficam em `produtos/<slug>/index.html`.
+- Os filtros e as ampliações de tela usam `catalogo.js`. O catálogo, as páginas e os links continuam acessíveis sem JavaScript.
+- Os ícones, as telas, os vídeos MP4 e as legendas em português ficam em `assets/produtos/`. As fontes locais usam a licença em `assets/inter-OFL.txt`.
+- Ao incluir um produto, atualize o cartão e o ItemList em `index.html`, crie a página do produto e inclua o endereço canônico em `sitemap.xml`.
 - `produtos/carro-das-delicias/politica-de-privacidade/index.html`: política de privacidade do app no domínio RDTech.
 - `produtos/carro-das-delicias/termos-de-servico/index.html`: termos de serviço do app no domínio RDTech.
 - `produtos/carro-das-delicias/excluir-conta/index.html`: formulário público de solicitação de exclusão de conta.
