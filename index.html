@@ -3,15 +3,15 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>RDTech | Site oficial</title>
+    <title>RDTech | Aplicativos, jogos e plataformas</title>
     <meta name="description" content="Conheça os aplicativos, jogos, plataformas web e softwares para PC da RDTech. Veja os recursos, baixe os produtos e encontre suporte.">
     <meta name="robots" content="index, follow">
-    <meta name="theme-color" content="#0f3d3e">
+    <meta name="theme-color" content="#06191e">
     <link rel="canonical" href="https://www.rdtech.dev.br/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="RDTech">
     <meta property="og:locale" content="pt_BR">
-    <meta property="og:title" content="RDTech | Site oficial">
+    <meta property="og:title" content="RDTech | Aplicativos, jogos e plataformas">
     <meta property="og:description" content="Conheça os aplicativos, jogos, plataformas web e softwares para PC da RDTech. Veja os recursos, baixe os produtos e encontre suporte.">
     <meta property="og:url" content="https://www.rdtech.dev.br/">
     <meta property="og:image" content="https://www.rdtech.dev.br/assets/rdtech-og.jpg">
@@ -19,16 +19,16 @@
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Ambiente de tecnologia da RDTech">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="RDTech | Site oficial">
+    <meta name="twitter:title" content="RDTech | Aplicativos, jogos e plataformas">
     <meta name="twitter:description" content="Conheça os aplicativos, jogos, plataformas web e softwares para PC da RDTech. Veja os recursos, baixe os produtos e encontre suporte.">
     <meta name="twitter:image" content="https://www.rdtech.dev.br/assets/rdtech-og.jpg">
     <link rel="icon" href="/assets/rdtech-icon.png" type="image/png">
     <link rel="apple-touch-icon" href="/assets/rdtech-icon.png">
-    <link rel="preload" href="/assets/rdtech-technology-workspace.webp" as="image" type="image/webp">
-    <link rel="preload" href="/assets/inter-700.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/manrope-700.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/rd-camada-2.webp" as="image">
     <link rel="stylesheet" href="/styles.css">
-    <link rel="stylesheet" href="/catalogo.css">
     <script src="/catalogo.js" defer></script>
+    <link rel="stylesheet" href="/catalogo.css">
     <!-- Search Console: prefira verificar rdtech.dev.br como propriedade de domínio via DNS TXT. Se usar tag HTML, cole a meta tag exata do Google aqui. -->
     <script type="application/ld+json">
       {
@@ -118,84 +118,95 @@
       }
     </script>
   </head>
-  <body>
+  <body class="home">
     <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
-
     <header class="site-header" aria-label="Cabeçalho principal">
       <nav class="nav-shell" aria-label="Navegação principal">
         <a class="brand" href="/" aria-label="RDTech, página inicial">
-          <img class="brand-icon" src="/assets/rdtech-icon.png" alt="" width="40" height="40" aria-hidden="true">
+          <img class="brand-icon" src="/assets/rdtech-icon.webp" alt="" width="38" height="38">
           <span>RDTech</span>
         </a>
         <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-links" hidden>
-          Menu <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></svg>
+          Menu <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h18M3 17h18"/></svg><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></svg>
         </button>
         <div class="nav-links" id="nav-links">
-          <a href="/#atuacao">
-            <svg aria-hidden="true" viewBox="0 0 24 24">
-              <path d="M4 14h4l3-9 4 16 3-7h2"/>
-            </svg>
-            Atuação
-          </a>
-          <a href="/#produtos">
-            <svg aria-hidden="true" viewBox="0 0 24 24">
-              <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
-              <path d="m3.27 6.96 8.73 5.05 8.73-5.05"/>
-              <path d="M12 22.08V12"/>
-            </svg>
-            Produtos
-          </a>
-          <a href="/#organizacao">
-            <svg aria-hidden="true" viewBox="0 0 24 24">
-              <path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18"/>
-              <path d="M6 12H4a2 2 0 0 0-2 2v8h20v-8a2 2 0 0 0-2-2h-2"/>
-              <path d="M10 6h4"/>
-              <path d="M10 10h4"/>
-              <path d="M10 14h4"/>
-            </svg>
-            Organização
-          </a>
-          <a href="/contato/">
-            <svg aria-hidden="true" viewBox="0 0 24 24">
-              <path d="M4 4h16v16H4z"/>
-              <path d="m22 6-10 7L2 6"/>
-            </svg>
-            Contato
-          </a>
-          <a href="/privacidade/">
-            <svg aria-hidden="true" viewBox="0 0 24 24">
-              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-              <path d="M9 12l2 2 4-4"/>
-            </svg>
-            Privacidade
-          </a>
+          <a href="/#produtos">Produtos</a>
+          <a href="/#atuacao">Atuação</a>
+          <a href="/#organizacao">Sobre a RDTech</a>
+          <a href="/privacidade/">Privacidade</a>
+          <a href="/contato/" class="nav-cta">Fale conosco <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
         </div>
       </nav>
+      <span class="reading-progress" aria-hidden="true"></span>
     </header>
 
     <main id="conteudo">
       <section class="hero" aria-labelledby="hero-title">
-        <picture class="hero-media">
-          <source srcset="/assets/rdtech-technology-workspace.webp" type="image/webp">
-          <img class="hero-image" src="/assets/rdtech-technology-workspace.jpg" alt="Ambiente de trabalho tecnológico com notebook e interfaces digitais.">
-        </picture>
-        <div class="hero-overlay" aria-hidden="true"></div>
-        <div class="hero-content">
-          <p class="eyebrow">Desenvolvimento de software</p>
-          <h1 id="hero-title">RDTech</h1>
-          <p class="hero-copy">
-            Criamos aplicativos, jogos e ferramentas para o seu dia a dia, do celular ao computador.
-          </p>
-          <div class="hero-actions" aria-label="Ações principais">
-            <a class="button button-primary" href="#produtos">Conhecer produtos <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
-            <a class="button button-secondary" href="/contato/">Entrar em contato <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h18v14H3zM3 5l9 7 9-7"/></svg></a>
+        <div class="section hero-frame">
+          <div class="hero-content">
+            <p class="eyebrow">Desenvolvimento de software</p>
+            <h1 id="hero-title"><span>Software para</span> <span>o seu <em>dia a dia.</em></span></h1>
+            <p class="hero-copy">Do entretenimento à manutenção de computadores, conheça os aplicativos, jogos e plataformas da RDTech.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#produtos">Explorar produtos <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+              <a class="button button-secondary" href="#organizacao">Sobre a RDTech <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+            </div>
+          </div>
+          <div class="hero-art">
+            <svg class="traces" aria-hidden="true" viewBox="0 0 960 700" fill="none">
+            <g id="board-lines">
+              <path d="M426 460 182 377h-62L-80 308" pathLength="100"/>
+              <path d="M426 477 165 389H94L-40 343" pathLength="100"/>
+              <path d="M388 484 118 391 52 443H-70" pathLength="100"/>
+              <path d="M371 498 234 452 20 627" pathLength="100"/>
+              <path d="M410 520 303 560v34l-192 157" pathLength="100"/>
+              <path d="M460 515l-92 75v47l-91 75" pathLength="100"/>
+              <path d="M496 486 744 571h99l197 68" pathLength="100"/>
+              <path d="M562 474 807 558h78l170 58" pathLength="100"/>
+              <path d="M524 436 718 503l148-121 177 61" pathLength="100"/>
+              <path d="M555 416 680 459l114-93h108l173-143" pathLength="100"/>
+              <path d="M589 333 772 183l143 50 120-98" pathLength="100"/>
+              <path d="M601 286 740 171v-32L937-24" pathLength="100"/>
+              <path d="M447 235 613 98V69l120-99" pathLength="100"/>
+              <path d="M489 383 154 269H89l-166-56" pathLength="100"/>
+              <path d="M499 364 235 272v-36L26 164" pathLength="100"/>
+              <path d="M374 302 67 197v-48L-72 99" pathLength="100"/>
+            </g>
+            <g class="terminals"><circle cx="182" cy="377" r="3"/><circle cx="94" cy="389" r="3"/><circle cx="234" cy="452" r="3"/><circle cx="303" cy="560" r="3"/><circle cx="368" cy="590" r="3"/><circle cx="744" cy="571" r="3"/><circle cx="807" cy="558" r="3"/><circle cx="866" cy="382" r="3"/><circle cx="772" cy="183" r="3"/><circle cx="740" cy="139" r="3"/><circle cx="154" cy="269" r="3"/><circle cx="235" cy="236" r="3"/><circle cx="67" cy="149" r="3"/></g>
+            <g class="current">
+              <path d="M426 460 182 377h-62L-80 308" pathLength="100"/>
+              <path d="M426 477 165 389H94L-40 343" pathLength="100"/>
+              <path d="M388 484 118 391 52 443H-70" pathLength="100"/>
+              <path d="M371 498 234 452 20 627" pathLength="100"/>
+              <path d="M410 520 303 560v34l-192 157" pathLength="100"/>
+              <path d="M460 515l-92 75v47l-91 75" pathLength="100"/>
+              <path d="M496 486 744 571h99l197 68" pathLength="100"/>
+              <path d="M562 474 807 558h78l170 58" pathLength="100"/>
+              <path d="M524 436 718 503l148-121 177 61" pathLength="100"/>
+              <path d="M555 416 680 459l114-93h108l173-143" pathLength="100"/>
+              <path d="M589 333 772 183l143 50 120-98" pathLength="100"/>
+              <path d="M601 286 740 171v-32L937-24" pathLength="100"/>
+              <path d="M447 235 613 98V69l120-99" pathLength="100"/>
+              <path d="M489 383 154 269H89l-166-56" pathLength="100"/>
+              <path d="M499 364 235 272v-36L26 164" pathLength="100"/>
+              <path d="M374 302 67 197v-48L-72 99" pathLength="100"/>
+            </g>
+          </svg>
+            <div class="assembly" aria-hidden="true">
+              <div class="chip">
+                <img class="base" src="/assets/rd-camada-0.webp" width="1080" height="1080" alt="">
+                <img class="core" src="/assets/rd-camada-1.webp" width="1080" height="1080" alt="">
+                <img class="cover" src="/assets/rd-camada-2.webp" width="1080" height="1080" alt="" fetchpriority="high">
+              </div>
+            </div>
+            <button class="motion-toggle" type="button" aria-label="Pausar animação" title="Pausar animação" hidden><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 5h3v14H7zM14 5h3v14h-3z"/></svg><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m7 4 13 8-13 8z"/></svg></button>
           </div>
         </div>
       </section>
 
       <section class="section catalog" id="produtos" aria-labelledby="produtos-title">
         <div class="catalog-heading">
-          <h2 id="produtos-title">Nossos produtos</h2>
+          <h2 id="produtos-title">Nossos produtos<span>.</span></h2>
           <div class="catalog-filters" role="group" aria-label="Filtrar produtos" hidden>
             <button type="button" data-filter="todos" aria-pressed="true">Todos</button>
             <button type="button" data-filter="apps" aria-pressed="false">Aplicativos e jogos</button>
@@ -207,7 +218,7 @@
         <div class="catalog-grid">
           <article class="spotlight quantum-player" data-category="apps" aria-labelledby="quantum-player">
             <div class="spotlight-copy">
-              <div class="app-label"><img class="app-icon" width="56" height="56" src="/assets/produtos/quantum-player-icon.webp" alt=""><span>Reprodutor multimídia</span></div>
+              <div class="app-label"><img class="app-icon" width="56" height="56" src="/assets/produtos/quantum-player-icon.webp" alt=""><span>Produto em destaque</span></div>
               <h3 id="quantum-player">Quantum Player</h3>
               <p>Suas playlists no celular, no computador e na TV. Assista ao vivo ou continue a série de onde parou.</p>
               <div class="hero-actions">
@@ -215,18 +226,18 @@
                 <a class="button button-secondary" href="https://portal.quantumplayer.workers.dev/downloads">Baixar <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a>
               </div>
             </div>
-            <a class="spotlight-art" href="/produtos/quantum-player/" aria-label="Conhecer o Quantum Player" tabindex="-1" aria-hidden="true">
+            <div class="spotlight-art" aria-hidden="true">
               <div class="devices" aria-hidden="true">
                 <img class="screen-tv" src="/assets/produtos/quantum-tv.webp" width="1280" height="720" alt="">
                 <img class="screen-phone" src="/assets/produtos/quantum-celular.webp" width="390" height="844" alt="">
               </div>
-            </a>
+            </div>
           </article>
           <article class="catalog-card carro-das-delicias" data-category="apps" aria-labelledby="carro-das-delicias">
             <div class="card-art"><img class="bakery" loading="lazy" src="/assets/produtos/carro-card.webp" alt=""></div>
             <div class="card-body">
               <div class="app-label"><img class="app-icon" width="56" height="56" src="/assets/produtos/carro-das-delicias-icon.webp" alt=""><span>Pedidos e entregas</span></div>
-              <h3 id="carro-das-delicias"><a href="/produtos/carro-das-delicias/">Carro das Delícias <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></h3>
+              <h3 id="carro-das-delicias"><a href="/produtos/carro-das-delicias/">Carro das Delícias <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
               <p>Confira o cardápio, peça seus doces e salgados e acompanhe a Kombi no mapa.</p>
             </div>
           </article>
@@ -234,7 +245,7 @@
             <div class="card-art"><div class="phones" aria-hidden="true"><img loading="lazy" src="/assets/produtos/verso-2.webp" alt=""><img loading="lazy" src="/assets/produtos/verso-1.webp" alt=""><img loading="lazy" src="/assets/produtos/verso-3.webp" alt=""></div></div>
             <div class="card-body">
               <div class="app-label"><img class="app-icon" width="56" height="56" src="/assets/produtos/verso-icon.webp" alt=""><span>Jogo de palavras</span></div>
-              <h3 id="verso"><a href="/produtos/verso/">Verso <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></h3>
+              <h3 id="verso"><a href="/produtos/verso/">Verso <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
               <p>Seis jogos de palavras em português, com desafios diários e conquistas.</p>
             </div>
           </article>
@@ -242,7 +253,7 @@
             <div class="card-art"><img class="browser-shot" loading="lazy" width="1366" height="834" src="/assets/produtos/mundo-site.webp" alt=""></div>
             <div class="card-body">
               <div class="app-label"><img class="app-icon" width="56" height="56" src="/assets/produtos/mundo-da-informatica-icon.webp" alt=""><span>Acervo técnico</span></div>
-              <h3 id="mundo-da-informatica"><a href="/produtos/mundo-da-informatica/">Mundo da Informática <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></h3>
+              <h3 id="mundo-da-informatica"><a href="/produtos/mundo-da-informatica/">Mundo da Informática <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
               <p>Pesquise arquivos de BIOS, EC, BoardView e esquemas elétricos por modelo ou código da placa.</p>
             </div>
           </article>
@@ -250,7 +261,7 @@
             <div class="card-art"><div class="emblem" aria-hidden="true"><img loading="lazy" width="160" height="160" src="/assets/produtos/govrp-icon.webp" alt=""></div></div>
             <div class="card-body">
               <div class="app-label"><img class="app-icon" width="56" height="56" src="/assets/produtos/govrp-icon.webp" alt=""><span>Simulação política</span></div>
-              <h3 id="govrp"><a href="/produtos/govrp/">GOVRP <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></h3>
+              <h3 id="govrp"><a href="/produtos/govrp/">GOVRP <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
               <p>Uma simulação da política brasileira com partidos, eleições, mandatos e votações.</p>
             </div>
           </article>
@@ -258,7 +269,7 @@
             <div class="card-art"><img class="browser-shot" loading="lazy" width="1366" height="834" src="/assets/produtos/hardware-site.webp" alt=""></div>
             <div class="card-body">
               <div class="app-label"><img class="app-icon" width="56" height="56" src="/assets/produtos/hardware-diagnostics-icon.svg" alt=""><span>Diagnóstico de hardware</span></div>
-              <h3 id="hardware-diagnostics"><a href="/produtos/hardware-diagnostics/">Hardware Diagnostics <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></h3>
+              <h3 id="hardware-diagnostics"><a href="/produtos/hardware-diagnostics/">Hardware Diagnostics <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
               <p>Teste o teclado, o touchpad, o áudio e a webcam pelo navegador e gere um relatório.</p>
             </div>
           </article>
@@ -266,129 +277,91 @@
             <div class="card-art"><div class="emblem" aria-hidden="true"><img loading="lazy" width="160" height="160" src="/assets/produtos/autotec-plus-icon.webp" alt=""></div></div>
             <div class="card-body">
               <div class="app-label"><img class="app-icon" width="56" height="56" src="/assets/produtos/autotec-plus-icon.webp" alt=""><span>Automação para PC</span></div>
-              <h3 id="autotec-plus"><a href="/produtos/autotec-plus/">AutoTEC Plus <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></h3>
+              <h3 id="autotec-plus"><a href="/produtos/autotec-plus/">AutoTEC Plus <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
               <p>Automatize a instalação de programas e as atualizações após formatar o computador.</p>
             </div>
           </article>
         </div>
       </section>
 
-      <section class="section" id="atuacao" aria-labelledby="atuacao-title">
-        <div class="section-heading">
-          <p class="eyebrow">Atuação</p>
-          <h2 id="atuacao-title">Software prático para operações digitais</h2>
-          <p>
-            A RDTech trabalha no planejamento, construção e manutenção de produtos digitais para web, dispositivos móveis e integrações entre sistemas.
-          </p>
-        </div>
-
-        <div class="feature-grid">
-          <article class="feature-item">
-            <span class="feature-icon" aria-hidden="true">01</span>
-            <h3>Aplicativos</h3>
-            <p>Projetos mobile e experiências conectadas para publicação, suporte e evolução contínua.</p>
-          </article>
-          <article class="feature-item">
-            <span class="feature-icon" aria-hidden="true">02</span>
-            <h3>Plataformas web</h3>
-            <p>Interfaces responsivas, painéis internos e serviços web orientados a desempenho e clareza.</p>
-          </article>
-          <article class="feature-item">
-            <span class="feature-icon" aria-hidden="true">03</span>
-            <h3>Integrações</h3>
-            <p>Conexão entre APIs, automações e fluxos digitais para reduzir trabalho manual e inconsistências.</p>
-          </article>
-          <article class="feature-item">
-            <span class="feature-icon" aria-hidden="true">04</span>
-            <h3>Segurança</h3>
-            <p>Boas práticas de privacidade, controle de acesso e revisão técnica desde as primeiras entregas.</p>
-          </article>
+      <section class="services" id="atuacao" aria-labelledby="atuacao-title">
+        <div class="section services-grid">
+          <div class="service-heading">
+            <p class="eyebrow">Atuação</p>
+            <h2 id="atuacao-title">O que fazemos<span>.</span></h2>
+            <picture>
+              <source srcset="/assets/rdtech-technology-workspace.webp" type="image/webp">
+              <img loading="lazy" src="/assets/rdtech-technology-workspace.jpg" alt="Bancada com notebook e dispositivos móveis.">
+            </picture>
+          </div>
+          <div class="feature-grid">
+            <details class="feature-item" open>
+              <summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 2h10a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1M11 18.5h2"/></svg>Aplicativos<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary>
+              <p>Criamos aplicativos para assistir, jogar e fazer pedidos. No Quantum Player, por exemplo, você retoma uma série de onde parou.</p>
+            </details>
+            <details class="feature-item">
+              <summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 4h20v16H2zM2 9h20M5 6.5h.1M8 6.5h.1M11 6.5h.1"/></svg>Plataformas web<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary>
+              <p>Desenvolvemos sites que funcionam direto no navegador, de jogos de simulação a ferramentas para diagnóstico de hardware.</p>
+            </details>
+            <details class="feature-item">
+              <summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 7 7 9a4 4 0 0 0 0 6l2 2a4 4 0 0 0 6 0l2-2-8-8Zm-1 9-5 5M14 7l3-3m0 6 3-3M12 4l8 8"/></svg>Integrações e automação<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary>
+              <p>Conectamos serviços e automatizamos tarefas repetitivas, como instalar programas e atualizar computadores com o AutoTEC Plus.</p>
+            </details>
+            <details class="feature-item">
+              <summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2 3 6v5c0 5 4 9 9 11 5-2 9-6 9-11V6l-9-4ZM8 12l3 3 5-6"/></svg>Segurança e privacidade<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary>
+              <p>Definimos permissões de acesso e mantemos canais de suporte para você consultar, corrigir ou excluir seus dados.</p>
+            </details>
+          </div>
         </div>
       </section>
 
-      <section class="section section-muted" id="organizacao" aria-labelledby="organizacao-title">
-        <div class="organization-layout">
-          <div class="section-heading compact">
-            <p class="eyebrow">Organização</p>
-            <h2 id="organizacao-title">Informações institucionais</h2>
-            <p>
-              Este domínio é mantido pela RDTech para comunicação oficial, suporte aos usuários e publicação de informações relacionadas aos seus produtos digitais.
-            </p>
-          </div>
-
-          <dl class="info-list">
-            <div>
-              <dt>Nome</dt>
-              <dd>RDTech</dd>
-            </div>
-            <div>
-              <dt>Site principal</dt>
-              <dd><a href="https://www.rdtech.dev.br/">https://www.rdtech.dev.br</a></dd>
-            </div>
-            <div>
-              <dt>Suporte</dt>
-              <dd><a href="mailto:suporte@rdtech.dev.br">suporte@rdtech.dev.br</a></dd>
-            </div>
-            <div>
-              <dt>País de operação</dt>
-              <dd>Brasil</dd>
-            </div>
-          </dl>
+      <section class="section organization" id="organizacao" aria-labelledby="organizacao-title">
+        <div>
+          <p class="eyebrow">Organização</p>
+          <h2 id="organizacao-title">Sobre a RDTech<span>.</span></h2>
+          <p>A RDTech desenvolve e mantém produtos digitais no Brasil. Este é o nosso canal oficial para encontrar aplicativos, consultar documentos e falar com a equipe.</p>
+          <a class="button button-primary" href="/contato/">Fale conosco <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
         </div>
+        <dl class="info-list">
+          <div><dt>Nome</dt><dd>RDTech</dd></div>
+          <div><dt>Site oficial</dt><dd><a href="https://www.rdtech.dev.br/">www.rdtech.dev.br</a></dd></div>
+          <div><dt>Suporte</dt><dd><a href="mailto:suporte@rdtech.dev.br">suporte@rdtech.dev.br</a></dd></div>
+          <div><dt>País de operação</dt><dd>Brasil</dd></div>
+        </dl>
       </section>
     </main>
 
     <footer class="site-footer">
-      <div>
-        <a class="brand footer-brand" href="/" aria-label="RDTech, página inicial">
-          <img class="brand-icon" src="/assets/rdtech-icon.png" alt="" width="36" height="36" aria-hidden="true">
-          <span>RDTech</span>
-        </a>
-        <p>Desenvolvimento de software, aplicativos e soluções digitais.</p>
+      <div class="section">
+        <div class="footer-main">
+          <div>
+            <a class="brand" href="/" aria-label="RDTech, página inicial">
+              <img class="brand-icon" src="/assets/rdtech-icon.webp" alt="" width="38" height="38">
+              <span>RDTech</span>
+            </a>
+            <p>Aplicativos, jogos e plataformas desenvolvidos no Brasil.</p>
+          </div>
+          <nav class="footer-links" aria-label="Links do rodapé">
+            <a href="/#produtos">Produtos</a>
+            <a href="/#atuacao">Atuação</a>
+            <a href="/#organizacao">Sobre a RDTech</a>
+            <a href="/contato/">Contato <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          </nav>
+          <div class="footer-help">
+            <span>Suporte</span>
+            <a href="mailto:suporte@rdtech.dev.br">suporte@rdtech.dev.br <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-base">
+          <span>© 2026 RDTech</span>
+          <nav aria-label="Informações legais">
+            <a href="/privacidade/">Privacidade</a>
+            <a href="/termos/">Termos de uso</a>
+            <a href="/sitemap.xml">Sitemap</a>
+          </nav>
+          <a class="to-top" href="#conteudo" aria-label="Voltar ao início da página"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
+        </div>
       </div>
-      <nav class="footer-links" aria-label="Links do rodapé">
-        <a href="/contato/">
-          <svg aria-hidden="true" viewBox="0 0 24 24">
-            <path d="M4 4h16v16H4z"/>
-            <path d="m22 6-10 7L2 6"/>
-          </svg>
-          Contato
-        </a>
-        <a href="/privacidade/">
-          <svg aria-hidden="true" viewBox="0 0 24 24">
-            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-            <path d="M9 12l2 2 4-4"/>
-          </svg>
-          Privacidade
-        </a>
-        <a href="/termos/">
-          <svg aria-hidden="true" viewBox="0 0 24 24">
-            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
-            <path d="M14 2v6h6"/>
-            <path d="M8 13h8"/>
-            <path d="M8 17h6"/>
-          </svg>
-          Termos
-        </a>
-        <a href="/#produtos">
-          <svg aria-hidden="true" viewBox="0 0 24 24">
-            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
-            <path d="m3.27 6.96 8.73 5.05 8.73-5.05"/>
-            <path d="M12 22.08V12"/>
-          </svg>
-          Produtos
-        </a>
-        <a href="/sitemap.xml">
-          <svg aria-hidden="true" viewBox="0 0 24 24">
-            <path d="M12 3v6"/>
-            <path d="M5 21v-6a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v6"/>
-            <path d="M5 21h4"/>
-            <path d="M15 21h4"/>
-            <path d="M9 9h6"/>
-          </svg>
-          Sitemap
-        </a>
-      </nav>
     </footer>
   </body>
 </html>

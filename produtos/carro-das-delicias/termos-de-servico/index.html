@@ -6,7 +6,7 @@
     <title>Termos de Serviço do Carro das Delícias | RDTech</title>
     <meta name="description" content="Termos de Serviço do aplicativo Carro das Delícias, da RDTech: regras de uso, cadastro, pedidos, pagamentos, entregas e responsabilidades.">
     <meta name="robots" content="index, follow">
-    <meta name="theme-color" content="#0f3d3e">
+    <meta name="theme-color" content="#06191e">
     <link rel="canonical" href="https://www.rdtech.dev.br/produtos/carro-das-delicias/termos-de-servico/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="RDTech">
@@ -22,48 +22,30 @@
     <meta name="twitter:image" content="https://www.rdtech.dev.br/assets/carro-das-delicias-icon.png">
     <link rel="icon" href="/assets/rdtech-icon.png" type="image/png">
     <link rel="apple-touch-icon" href="/assets/rdtech-icon.png">
+    <link rel="preload" href="/assets/manrope-700.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/styles.css">
+    <script src="/catalogo.js" defer></script>
   </head>
-  <body>
+  <body class="reading">
     <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
-
     <header class="site-header" aria-label="Cabeçalho principal">
       <nav class="nav-shell" aria-label="Navegação principal">
         <a class="brand" href="/" aria-label="RDTech, página inicial">
-          <img class="brand-icon" src="/assets/rdtech-icon.png" alt="" width="40" height="40" aria-hidden="true">
+          <img class="brand-icon" src="/assets/rdtech-icon.webp" alt="" width="38" height="38">
           <span>RDTech</span>
         </a>
-        <div class="nav-links">
-          <a href="/#atuacao">
-            <svg aria-hidden="true" viewBox="0 0 24 24">
-              <path d="M4 14h4l3-9 4 16 3-7h2"/>
-            </svg>
-            Atuação
-          </a>
-          <a href="/#produtos">
-            <svg aria-hidden="true" viewBox="0 0 24 24">
-              <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
-              <path d="m3.27 6.96 8.73 5.05 8.73-5.05"/>
-              <path d="M12 22.08V12"/>
-            </svg>
-            Produtos
-          </a>
-          <a href="/contato/">
-            <svg aria-hidden="true" viewBox="0 0 24 24">
-              <path d="M4 4h16v16H4z"/>
-              <path d="m22 6-10 7L2 6"/>
-            </svg>
-            Contato
-          </a>
-          <a href="/privacidade/">
-            <svg aria-hidden="true" viewBox="0 0 24 24">
-              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-              <path d="M9 12l2 2 4-4"/>
-            </svg>
-            Privacidade
-          </a>
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-links" hidden>
+          Menu <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h18M3 17h18"/></svg><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></svg>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a href="/#produtos" aria-current="location">Produtos</a>
+          <a href="/#atuacao">Atuação</a>
+          <a href="/#organizacao">Sobre a RDTech</a>
+          <a href="/privacidade/">Privacidade</a>
+          <a href="/contato/" class="nav-cta">Fale conosco <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
         </div>
       </nav>
+      <span class="reading-progress" aria-hidden="true"></span>
     </header>
 
     <main id="conteudo">
@@ -78,125 +60,165 @@
         </nav>
       </section>
 
-      <article class="content-page legal-page">
-        <section>
-          <p>Estes Termos de Serviço regulam o uso do aplicativo <strong>Carro das Delícias</strong>, uma plataforma para consulta de cardápio, realização de pedidos, acompanhamento de entregas e comunicação com o serviço de food truck.</p>
-          <p>Ao acessar ou utilizar o app, você concorda com estes termos. Se não concordar, não utilize o aplicativo.</p>
-        </section>
+      <div class="section reading-layout">
+        <aside class="toc">
+          <button type="button" aria-controls="topics" aria-expanded="false" hidden><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 5h14M7 12h14M7 19h14M3 5h.1M3 12h.1M3 19h.1"/></svg> Nesta página <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button>
+          <span>Nesta página</span>
+          <nav id="topics" aria-label="Índice do documento">
+            <a href="#secao-1"><span>01</span>Uso do aplicativo</a>
+            <a href="#secao-2"><span>02</span>Cadastro e conta</a>
+            <a href="#secao-3"><span>03</span>Modo visitante</a>
+            <a href="#secao-4"><span>04</span>Produtos, preços e disponibilidade</a>
+            <a href="#secao-5"><span>05</span>Pedidos e entregas</a>
+            <a href="#secao-6"><span>06</span>Pagamentos</a>
+            <a href="#secao-7"><span>07</span>Cancelamentos e reembolsos</a>
+            <a href="#secao-8"><span>08</span>Notificações</a>
+            <a href="#secao-9"><span>09</span>Condutas proibidas</a>
+            <a href="#secao-10"><span>10</span>Privacidade e dados pessoais</a>
+            <a href="#secao-11"><span>11</span>Exclusão de conta</a>
+            <a href="#secao-12"><span>12</span>Alterações no serviço e nos termos</a>
+            <a href="#secao-13"><span>13</span>Limitação de responsabilidade</a>
+            <a href="#secao-14"><span>14</span>Contato</a>
+          </nav>
+        </aside>
+        <article class="content-page legal-page">
+          <section>
+            <p>Estes Termos de Serviço regulam o uso do aplicativo <strong>Carro das Delícias</strong>, uma plataforma para consulta de cardápio, realização de pedidos, acompanhamento de entregas e comunicação com o serviço de food truck.</p>
+            <p>Ao acessar ou utilizar o app, você concorda com estes termos. Se não concordar, não utilize o aplicativo.</p>
+          </section>
 
-        <section>
-          <h2>1. Uso do aplicativo</h2>
-          <p>O app permite que usuários visualizem produtos, criem conta, façam pedidos, acompanhem status, favoritem produtos, recebam notificações e acompanhem a localização da Kombi quando o rastreamento estiver ativo.</p>
-          <p>Você deve utilizar o app de forma lícita, respeitosa e compatível com a finalidade do serviço.</p>
-        </section>
+          <section>
+            <h2 id="secao-1">1. Uso do aplicativo</h2>
+            <p>O app permite que usuários visualizem produtos, criem conta, façam pedidos, acompanhem status, favoritem produtos, recebam notificações e acompanhem a localização da Kombi quando o rastreamento estiver ativo.</p>
+            <p>Você deve utilizar o app de forma lícita, respeitosa e compatível com a finalidade do serviço.</p>
+          </section>
 
-        <section>
-          <h2>2. Cadastro e conta</h2>
-          <ul>
-            <li>Para realizar pedidos e acessar funcionalidades completas, pode ser necessário criar uma conta.</li>
-            <li>Você deve fornecer informações verdadeiras, completas e atualizadas.</li>
-            <li>Você é responsável por manter a confidencialidade das suas credenciais.</li>
-            <li>Podemos suspender ou encerrar contas usadas para fraude, abuso, dados falsos, tentativa de burlar pagamentos ou uso indevido.</li>
-          </ul>
-        </section>
+          <section>
+            <h2 id="secao-2">2. Cadastro e conta</h2>
+            <ul>
+              <li>Para realizar pedidos e acessar funcionalidades completas, pode ser necessário criar uma conta.</li>
+              <li>Você deve fornecer informações verdadeiras, completas e atualizadas.</li>
+              <li>Você é responsável por manter a confidencialidade das suas credenciais.</li>
+              <li>Podemos suspender ou encerrar contas usadas para fraude, abuso, dados falsos, tentativa de burlar pagamentos ou uso indevido.</li>
+            </ul>
+          </section>
 
-        <section>
-          <h2>3. Modo visitante</h2>
-          <p>O app pode permitir navegação em modo visitante. Nesse modo, algumas funcionalidades podem ficar indisponíveis, como pedidos, favoritos, histórico, perfil e notificações vinculadas à conta.</p>
-        </section>
+          <section>
+            <h2 id="secao-3">3. Modo visitante</h2>
+            <p>O app pode permitir navegação em modo visitante. Nesse modo, algumas funcionalidades podem ficar indisponíveis, como pedidos, favoritos, histórico, perfil e notificações vinculadas à conta.</p>
+          </section>
 
-        <section>
-          <h2>4. Produtos, preços e disponibilidade</h2>
-          <ul>
-            <li>Produtos, imagens, descrições, preços, promoções e disponibilidade podem ser alterados a qualquer momento.</li>
-            <li>Promoções podem ter prazo, estoque, região ou quantidade limitada.</li>
-            <li>Em caso de indisponibilidade após o pedido, entraremos em contato para substituição, ajuste ou cancelamento.</li>
-          </ul>
-        </section>
+          <section>
+            <h2 id="secao-4">4. Produtos, preços e disponibilidade</h2>
+            <ul>
+              <li>Produtos, imagens, descrições, preços, promoções e disponibilidade podem ser alterados a qualquer momento.</li>
+              <li>Promoções podem ter prazo, estoque, região ou quantidade limitada.</li>
+              <li>Em caso de indisponibilidade após o pedido, entraremos em contato para substituição, ajuste ou cancelamento.</li>
+            </ul>
+          </section>
 
-        <section>
-          <h2>5. Pedidos e entregas</h2>
-          <ul>
-            <li>Ao confirmar um pedido, você declara que as informações de contato e entrega estão corretas.</li>
-            <li>O prazo de entrega pode variar conforme localização, operação da Kombi, trânsito, clima, volume de pedidos e disponibilidade.</li>
-            <li>Se não for possível localizar o cliente por dados incorretos ou falta de resposta, o pedido poderá ser cancelado.</li>
-            <li>O acompanhamento da Kombi é uma estimativa operacional e pode ficar indisponível por falhas de sinal, GPS, internet ou bateria.</li>
-          </ul>
-        </section>
+          <section>
+            <h2 id="secao-5">5. Pedidos e entregas</h2>
+            <ul>
+              <li>Ao confirmar um pedido, você declara que as informações de contato e entrega estão corretas.</li>
+              <li>O prazo de entrega pode variar conforme localização, operação da Kombi, trânsito, clima, volume de pedidos e disponibilidade.</li>
+              <li>Se não for possível localizar o cliente por dados incorretos ou falta de resposta, o pedido poderá ser cancelado.</li>
+              <li>O acompanhamento da Kombi é uma estimativa operacional e pode ficar indisponível por falhas de sinal, GPS, internet ou bateria.</li>
+            </ul>
+          </section>
 
-        <section>
-          <h2>6. Pagamentos</h2>
-          <p>O app pode disponibilizar métodos como PIX, cartão de crédito e dinheiro, conforme disponibilidade no momento do pedido.</p>
-          <ul>
-            <li>Pagamentos online podem ser processados por terceiros, como AbacatePay e Stripe.</li>
-            <li>Não armazenamos dados completos de cartão de crédito.</li>
-            <li>Um pedido pode depender da confirmação do pagamento para prosseguir.</li>
-            <li>Falhas de pagamento, chargebacks, suspeita de fraude ou inconsistências podem resultar em cancelamento.</li>
-          </ul>
-        </section>
+          <section>
+            <h2 id="secao-6">6. Pagamentos</h2>
+            <p>O app pode disponibilizar métodos como PIX, cartão de crédito e dinheiro, conforme disponibilidade no momento do pedido.</p>
+            <ul>
+              <li>Pagamentos online podem ser processados por terceiros, como AbacatePay e Stripe.</li>
+              <li>Não armazenamos dados completos de cartão de crédito.</li>
+              <li>Um pedido pode depender da confirmação do pagamento para prosseguir.</li>
+              <li>Falhas de pagamento, chargebacks, suspeita de fraude ou inconsistências podem resultar em cancelamento.</li>
+            </ul>
+          </section>
 
-        <section>
-          <h2>7. Cancelamentos e reembolsos</h2>
-          <p>Cancelamentos e reembolsos podem variar conforme status do pedido, preparação do produto, forma de pagamento e regras operacionais vigentes.</p>
-          <p>Quando cabível, o reembolso será processado pelo mesmo meio de pagamento ou por outro método informado pelo suporte.</p>
-        </section>
+          <section>
+            <h2 id="secao-7">7. Cancelamentos e reembolsos</h2>
+            <p>Cancelamentos e reembolsos podem variar conforme status do pedido, preparação do produto, forma de pagamento e regras operacionais vigentes.</p>
+            <p>Quando cabível, o reembolso será processado pelo mesmo meio de pagamento ou por outro método informado pelo suporte.</p>
+          </section>
 
-        <section>
-          <h2>8. Notificações</h2>
-          <p>Podemos enviar notificações sobre pedidos, pagamentos, entregas, promoções, novidades e avisos importantes. Você pode gerenciar permissões nas configurações do dispositivo.</p>
-        </section>
+          <section>
+            <h2 id="secao-8">8. Notificações</h2>
+            <p>Podemos enviar notificações sobre pedidos, pagamentos, entregas, promoções, novidades e avisos importantes. Você pode gerenciar permissões nas configurações do dispositivo.</p>
+          </section>
 
-        <section>
-          <h2>9. Condutas proibidas</h2>
-          <ul>
-            <li>Usar dados falsos, de terceiros ou sem autorização.</li>
-            <li>Tentar acessar áreas administrativas sem permissão.</li>
-            <li>Fraudar pagamentos, cupons, promoções ou pedidos.</li>
-            <li>Interferir no funcionamento do app, servidores, banco de dados ou sistemas de terceiros.</li>
-            <li>Usar o app para fins ilegais, abusivos ou prejudiciais.</li>
-          </ul>
-        </section>
+          <section>
+            <h2 id="secao-9">9. Condutas proibidas</h2>
+            <ul>
+              <li>Usar dados falsos, de terceiros ou sem autorização.</li>
+              <li>Tentar acessar áreas administrativas sem permissão.</li>
+              <li>Fraudar pagamentos, cupons, promoções ou pedidos.</li>
+              <li>Interferir no funcionamento do app, servidores, banco de dados ou sistemas de terceiros.</li>
+              <li>Usar o app para fins ilegais, abusivos ou prejudiciais.</li>
+            </ul>
+          </section>
 
-        <section>
-          <h2>10. Privacidade e dados pessoais</h2>
-          <p>O tratamento de dados pessoais é descrito na <a href="/produtos/carro-das-delicias/politica-de-privacidade/">Política de Privacidade</a>. Ao usar o app, você também concorda com as práticas descritas nessa política.</p>
-        </section>
+          <section>
+            <h2 id="secao-10">10. Privacidade e dados pessoais</h2>
+            <p>O tratamento de dados pessoais é descrito na <a href="/produtos/carro-das-delicias/politica-de-privacidade/">Política de Privacidade</a>. Ao usar o app, você também concorda com as práticas descritas nessa política.</p>
+          </section>
 
-        <section>
-          <h2>11. Exclusão de conta</h2>
-          <p>Você pode solicitar a exclusão da conta pela página <a href="/produtos/carro-das-delicias/excluir-conta/">Solicitar Exclusão de Conta</a>. Algumas informações podem ser mantidas pelo período necessário para obrigações legais, fiscais, contábeis ou defesa de direitos.</p>
-        </section>
+          <section>
+            <h2 id="secao-11">11. Exclusão de conta</h2>
+            <p>Você pode solicitar a exclusão da conta pela página <a href="/produtos/carro-das-delicias/excluir-conta/">Solicitar Exclusão de Conta</a>. Algumas informações podem ser mantidas pelo período necessário para obrigações legais, fiscais, contábeis ou defesa de direitos.</p>
+          </section>
 
-        <section>
-          <h2>12. Alterações no serviço e nos termos</h2>
-          <p>Podemos atualizar o app, remover ou alterar funcionalidades, corrigir erros, suspender serviços temporariamente ou modificar estes termos. A versão atualizada será publicada nesta página.</p>
-        </section>
+          <section>
+            <h2 id="secao-12">12. Alterações no serviço e nos termos</h2>
+            <p>Podemos atualizar o app, remover ou alterar funcionalidades, corrigir erros, suspender serviços temporariamente ou modificar estes termos. A versão atualizada será publicada nesta página.</p>
+          </section>
 
-        <section>
-          <h2>13. Limitação de responsabilidade</h2>
-          <p>Trabalhamos para manter o app disponível e seguro, mas não garantimos funcionamento ininterrupto ou livre de falhas. Não nos responsabilizamos por indisponibilidades causadas por serviços de internet, provedores de pagamento, plataformas de terceiros, falhas de dispositivo, GPS ou força maior.</p>
-        </section>
+          <section>
+            <h2 id="secao-13">13. Limitação de responsabilidade</h2>
+            <p>Trabalhamos para manter o app disponível e seguro, mas não garantimos funcionamento ininterrupto ou livre de falhas. Não nos responsabilizamos por indisponibilidades causadas por serviços de internet, provedores de pagamento, plataformas de terceiros, falhas de dispositivo, GPS ou força maior.</p>
+          </section>
 
-        <section>
-          <h2>14. Contato</h2>
-          <p>Para dúvidas sobre estes termos, entre em contato pelo e-mail <a href="mailto:suporte@rdtech.dev.br">suporte@rdtech.dev.br</a>.</p>
-        </section>
-      </article>
+          <section>
+            <h2 id="secao-14">14. Contato</h2>
+            <p>Para dúvidas sobre estes termos, entre em contato pelo e-mail <a href="mailto:suporte@rdtech.dev.br">suporte@rdtech.dev.br</a>.</p>
+          </section>
+        </article>
+      </div>
     </main>
 
     <footer class="site-footer">
-      <div>
-        <a class="brand footer-brand" href="/" aria-label="RDTech, página inicial">
-          <img class="brand-icon" src="/assets/rdtech-icon.png" alt="" width="36" height="36" aria-hidden="true">
-          <span>RDTech</span>
-        </a>
-        <p>Desenvolvimento de software, aplicativos e soluções digitais.</p>
+      <div class="section">
+        <div class="footer-main">
+          <div>
+            <a class="brand" href="/" aria-label="RDTech, página inicial">
+              <img class="brand-icon" src="/assets/rdtech-icon.webp" alt="" width="38" height="38">
+              <span>RDTech</span>
+            </a>
+            <p>Aplicativos, jogos e plataformas desenvolvidos no Brasil.</p>
+          </div>
+          <nav class="footer-links" aria-label="Links do rodapé">
+            <a href="/#produtos">Produtos</a>
+            <a href="/#atuacao">Atuação</a>
+            <a href="/#organizacao">Sobre a RDTech</a>
+            <a href="/contato/">Contato <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          </nav>
+          <div class="footer-help">
+            <span>Suporte</span>
+            <a href="mailto:suporte@rdtech.dev.br">suporte@rdtech.dev.br <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-base">
+          <span>© 2026 RDTech</span>
+          <nav aria-label="Informações legais">
+            <a href="/privacidade/">Privacidade</a>
+            <a href="/termos/">Termos de uso</a>
+            <a href="/sitemap.xml">Sitemap</a>
+          </nav>
+          <a class="to-top" href="#conteudo" aria-label="Voltar ao início da página"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
+        </div>
       </div>
-      <nav class="footer-links" aria-label="Links do rodapé">
-        <a href="/produtos/carro-das-delicias/">Carro das Delícias</a>
-        <a href="/produtos/carro-das-delicias/politica-de-privacidade/">Privacidade</a>
-        <a href="/produtos/carro-das-delicias/excluir-conta/">Excluir conta</a>
-      </nav>
     </footer>
   </body>
 </html>

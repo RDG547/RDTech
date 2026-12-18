@@ -6,7 +6,7 @@
     <title>Excluir Conta do Carro das Delícias | RDTech</title>
     <meta name="description" content="Solicite a exclusão da sua conta no aplicativo Carro das Delícias e dos dados pessoais vinculados a ela. Veja o passo a passo e o prazo de atendimento.">
     <meta name="robots" content="index, follow">
-    <meta name="theme-color" content="#0f3d3e">
+    <meta name="theme-color" content="#06191e">
     <link rel="canonical" href="https://www.rdtech.dev.br/produtos/carro-das-delicias/excluir-conta/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="RDTech">
@@ -22,48 +22,30 @@
     <meta name="twitter:image" content="https://www.rdtech.dev.br/assets/carro-das-delicias-icon.png">
     <link rel="icon" href="/assets/rdtech-icon.png" type="image/png">
     <link rel="apple-touch-icon" href="/assets/rdtech-icon.png">
+    <link rel="preload" href="/assets/manrope-700.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/styles.css">
+    <script src="/catalogo.js" defer></script>
   </head>
-  <body>
+  <body class="account">
     <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
-
     <header class="site-header" aria-label="Cabeçalho principal">
       <nav class="nav-shell" aria-label="Navegação principal">
         <a class="brand" href="/" aria-label="RDTech, página inicial">
-          <img class="brand-icon" src="/assets/rdtech-icon.png" alt="" width="40" height="40" aria-hidden="true">
+          <img class="brand-icon" src="/assets/rdtech-icon.webp" alt="" width="38" height="38">
           <span>RDTech</span>
         </a>
-        <div class="nav-links">
-          <a href="/#atuacao">
-            <svg aria-hidden="true" viewBox="0 0 24 24">
-              <path d="M4 14h4l3-9 4 16 3-7h2"/>
-            </svg>
-            Atuação
-          </a>
-          <a href="/#produtos">
-            <svg aria-hidden="true" viewBox="0 0 24 24">
-              <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
-              <path d="m3.27 6.96 8.73 5.05 8.73-5.05"/>
-              <path d="M12 22.08V12"/>
-            </svg>
-            Produtos
-          </a>
-          <a href="/contato/">
-            <svg aria-hidden="true" viewBox="0 0 24 24">
-              <path d="M4 4h16v16H4z"/>
-              <path d="m22 6-10 7L2 6"/>
-            </svg>
-            Contato
-          </a>
-          <a href="/privacidade/">
-            <svg aria-hidden="true" viewBox="0 0 24 24">
-              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-              <path d="M9 12l2 2 4-4"/>
-            </svg>
-            Privacidade
-          </a>
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-links" hidden>
+          Menu <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h18M3 17h18"/></svg><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></svg>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a href="/#produtos" aria-current="location">Produtos</a>
+          <a href="/#atuacao">Atuação</a>
+          <a href="/#organizacao">Sobre a RDTech</a>
+          <a href="/privacidade/">Privacidade</a>
+          <a href="/contato/" class="nav-cta">Fale conosco <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
         </div>
       </nav>
+      <span class="reading-progress" aria-hidden="true"></span>
     </header>
 
     <main id="conteudo">
@@ -143,20 +125,37 @@
     </main>
 
     <footer class="site-footer">
-      <div>
-        <a class="brand footer-brand" href="/" aria-label="RDTech, página inicial">
-          <img class="brand-icon" src="/assets/rdtech-icon.png" alt="" width="36" height="36" aria-hidden="true">
-          <span>RDTech</span>
-        </a>
-        <p>Desenvolvimento de software, aplicativos e soluções digitais.</p>
+      <div class="section">
+        <div class="footer-main">
+          <div>
+            <a class="brand" href="/" aria-label="RDTech, página inicial">
+              <img class="brand-icon" src="/assets/rdtech-icon.webp" alt="" width="38" height="38">
+              <span>RDTech</span>
+            </a>
+            <p>Aplicativos, jogos e plataformas desenvolvidos no Brasil.</p>
+          </div>
+          <nav class="footer-links" aria-label="Links do rodapé">
+            <a href="/#produtos">Produtos</a>
+            <a href="/#atuacao">Atuação</a>
+            <a href="/#organizacao">Sobre a RDTech</a>
+            <a href="/contato/">Contato <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          </nav>
+          <div class="footer-help">
+            <span>Suporte</span>
+            <a href="mailto:suporte@rdtech.dev.br">suporte@rdtech.dev.br <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-base">
+          <span>© 2026 RDTech</span>
+          <nav aria-label="Informações legais">
+            <a href="/privacidade/">Privacidade</a>
+            <a href="/termos/">Termos de uso</a>
+            <a href="/sitemap.xml">Sitemap</a>
+          </nav>
+          <a class="to-top" href="#conteudo" aria-label="Voltar ao início da página"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
+        </div>
       </div>
-      <nav class="footer-links" aria-label="Links do rodapé">
-        <a href="/produtos/carro-das-delicias/">Carro das Delícias</a>
-        <a href="/produtos/carro-das-delicias/politica-de-privacidade/">Privacidade</a>
-        <a href="/produtos/carro-das-delicias/termos-de-servico/">Termos</a>
-      </nav>
     </footer>
-
     <script>
       const phone = document.getElementById('phone');
       phone.addEventListener('input', function (event) {

@@ -7,7 +7,7 @@ Site institucional estático para `rdtech.dev.br`, preparado para deploy na Verc
 - `index.html`: página principal da RDTech com o catálogo em `/#produtos`.
 - As páginas de Quantum Player, Carro das Delícias, Verso, Mundo da Informática, GOVRP, Hardware Diagnostics e AutoTEC Plus ficam em `produtos/<slug>/index.html`.
 - Os filtros e as ampliações de tela usam `catalogo.js`. O catálogo, as páginas e os links continuam acessíveis sem JavaScript.
-- Os ícones, as telas, os vídeos MP4 e as legendas em português ficam em `assets/produtos/`. As fontes locais usam a licença em `assets/inter-OFL.txt`.
+- Os ícones, as telas, os vídeos MP4 e as legendas em português ficam em `assets/produtos/`. As licenças das fontes locais ficam em `assets/inter-OFL.txt` e `assets/manrope-OFL.txt`.
 - Ao incluir um produto, atualize o cartão e o ItemList em `index.html`, crie a página do produto e inclua o endereço canônico em `sitemap.xml`.
 - `produtos/carro-das-delicias/politica-de-privacidade/index.html`: política de privacidade do app no domínio RDTech.
 - `produtos/carro-das-delicias/termos-de-servico/index.html`: termos de serviço do app no domínio RDTech.
@@ -17,10 +17,16 @@ Site institucional estático para `rdtech.dev.br`, preparado para deploy na Verc
 - `termos/index.html`: termos de uso do site.
 - `robots.txt` e `sitemap.xml`: indexação.
 - `.well-known/security.txt`: contato público para assuntos de segurança.
-- `assets/rdtech-technology-workspace.webp`: imagem principal otimizada para carregamento rápido, com JPEG como fallback.
+- `assets/rdtech-technology-workspace.webp`: imagem da seção Atuação, com alternativa em JPEG.
 - `assets/rdtech-icon.png`: ícone oficial da empresa, gerado a partir da imagem do perfil RD Tech.
 - `assets/carro-das-delicias-icon.png`: ícone oficial do aplicativo Carro das Delícias usado na página do produto.
 - `vercel.json`: URLs limpas, barras finais e headers básicos de segurança.
+
+## Identidade visual e acessibilidade
+
+O arquivo `styles.css` define a navegação, o rodapé e as páginas institucionais. O arquivo `catalogo.css` define a abertura, os cartões e as páginas dos produtos. A abertura usa três camadas renderizadas na mesma projeção, de `assets/rd-camada-0.webp` a `assets/rd-camada-2.webp`.
+
+O controle da abertura pausa as animações contínuas. O site respeita `prefers-reduced-motion` e mantém os links disponíveis sem JavaScript. As galerias aceitam toque, setas do teclado e Esc.
 
 ## Deploy na Vercel
 
