@@ -307,6 +307,7 @@ p a:not(.button):hover, .content-page a:hover { color: var(--teal); }
 .contact-hero { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); }
 .contact-hero h1 { font-size: clamp(2.65rem, 5.4vw, 4.75rem); }
 .contact-hero p:not(.eyebrow) { max-width: 32rem; margin-bottom: 0; }
+.contato-acoes { margin-top: 1.75rem; }
 .mail-panel {
   border-radius: 1.55rem;
   background: radial-gradient(ellipse at 100% 0%, #136660, transparent 80%), var(--night);

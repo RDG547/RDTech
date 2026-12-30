@@ -1,14 +1,27 @@
 # Site oficial da RDTech
 
-Site institucional estático para `rdtech.dev.br`, preparado para deploy na Vercel e para verificação de propriedade no Google Search Console antes da validação da organização no Google Play Console.
+Site da RDTech em `www.rdtech.dev.br`: apresenta a empresa, mostra os projetos e recebe pedidos de orçamento. É estático, publicado pela Vercel a cada envio para a `main`.
 
 ## Estrutura
 
-- `index.html`: página principal da RDTech com o catálogo em `/#produtos`.
-- As páginas de Quantum Player, Carro das Delícias, Verso, Mundo da Informática, GOVRP, Hardware Diagnostics e AutoTEC Plus ficam em `produtos/<slug>/index.html`.
+- `index.html`: página inicial, na ordem abertura, demonstrações, serviços, projetos, como funciona, orçamento e sobre.
+- `demos.js`: as quatro demonstrações (lanchonete, pizzaria, loja de roupas e estúdio) e o caminho do pedido até a mensagem e o painel. Preços, sabores e peças ficam no começo de cada cena.
+- `efeitos.js`: chip da abertura, onda de luz, fio do "como funciona", globo do Mandato, morro e mini jogo do LaFAC e o formulário.
+- `inicio.css`: estilos só da página inicial.
+- As imagens das demonstrações ficam em `assets/demos/` e as dos jogos em `assets/jogos/`.
+- Cada projeto tem uma página em `produtos/<slug>/index.html`.
 - Os filtros e as ampliações de tela usam `catalogo.js`. O catálogo, as páginas e os links continuam acessíveis sem JavaScript.
-- Os ícones, as telas, os vídeos MP4 e as legendas em português ficam em `assets/produtos/`. As licenças das fontes locais ficam em `assets/inter-OFL.txt` e `assets/manrope-OFL.txt`.
-- Ao incluir um produto, atualize o cartão e o ItemList em `index.html`, crie a página do produto e inclua o endereço canônico em `sitemap.xml`.
+- Os ícones, as telas, os vídeos MP4 e as legendas em português dos outros projetos ficam em `assets/produtos/`. As licenças das fontes locais ficam em `assets/inter-OFL.txt` e `assets/manrope-OFL.txt`.
+- Ao incluir um projeto, atualize o cartão e o ItemList em `index.html`, crie a página e inclua o endereço canônico em `sitemap.xml`.
+
+### Receber os orçamentos pelo WhatsApp
+
+Em `index.html`, no formulário `form-orcamento`, preencha `data-whatsapp` com o número completo, só dígitos (exemplo: `5521999999999`). O botão passa a dizer "Enviar pelo WhatsApp". Vazio, o pedido sai pelo aplicativo de e-mail.
+
+### Marcas nas demonstrações
+
+As demonstrações usam marcas e preços de exemplo. Não coloque nome, logo ou cardápio de uma loja real sem a autorização do dono.
+
 - `produtos/carro-das-delicias/politica-de-privacidade/index.html`: política de privacidade do app no domínio RDTech.
 - `produtos/carro-das-delicias/termos-de-servico/index.html`: termos de serviço do app no domínio RDTech.
 - `produtos/carro-das-delicias/excluir-conta/index.html`: formulário público de solicitação de exclusão de conta.
@@ -17,7 +30,7 @@ Site institucional estático para `rdtech.dev.br`, preparado para deploy na Verc
 - `termos/index.html`: termos de uso do site.
 - `robots.txt` e `sitemap.xml`: indexação.
 - `.well-known/security.txt`: contato público para assuntos de segurança.
-- `assets/rdtech-technology-workspace.webp`: imagem da seção Atuação, com alternativa em JPEG.
+
 - `assets/rdtech-icon.png`: ícone oficial da empresa, gerado a partir da imagem do perfil RD Tech.
 - `assets/carro-das-delicias-icon.png`: ícone oficial do aplicativo Carro das Delícias usado na página do produto.
 - `vercel.json`: URLs limpas, barras finais e headers básicos de segurança.

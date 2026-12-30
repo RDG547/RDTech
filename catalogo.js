@@ -139,7 +139,7 @@
       }
     }, { rootMargin: "0px 0px 34px" });
     all(".catalog-grid > article, .resource-grid > div, .screen-gallery > a, " +
-        ".services-grid > div, .organization > *, .contact-methods article, .app-links, .next-product")
+        ".organization > *, .contact-methods article, .app-links, .next-product, .convite")
       .forEach(item => {
         if (item.getBoundingClientRect().top >= innerHeight - 16) observer.observe(item);
       });
@@ -162,8 +162,11 @@
       }
       const visible = products.filter(item => category === "todos" || item.dataset.category === category);
       products.forEach(item => item.hidden = !visible.includes(item));
-      grid.classList.toggle("single", visible.length === 1);
-      one("#product-count").textContent = visible.length === 1 ? "1 produto" : visible.length + " produtos";
+      // O destaque ocupa a linha toda; o resto se divide conforme a quantidade.
+      const cards = visible.filter(item => item.classList.contains("catalog-card")).length;
+      grid.classList.toggle("single", cards === 1);
+      if (category === "todos") delete grid.dataset.n; else grid.dataset.n = cards;
+      one("#product-count").textContent = visible.length === 1 ? "1 projeto" : visible.length + " projetos";
       const bounds = visible.map(item => item.getBoundingClientRect());
       visible.forEach((item, i) => {
         const before = old.get(item);
