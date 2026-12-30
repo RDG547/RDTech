@@ -1,4 +1,4 @@
-// Efeitos do site: chip que abre, onda de luz, fio do processo, globo do Mandato, morro e mapa do LaFAC e pedido de orçamento.
+// Efeitos do site: chip e trilhas dos serviços, onda de luz, fio do processo, globo do Mandato, morro e mapa do LaFAC e pedido de orçamento.
 (() => {
   const um = (s, c = document) => c.querySelector(s);
   const todos = (s, c = document) => Array.from(c.querySelectorAll(s));
@@ -15,20 +15,31 @@
     return acorda;
   }
 
-  /* Abertura: segurar ou tocar no chip separa as camadas, com a mesma mola do lanche. Rolar a página também abre. */
-  const chip = um(".hero .chip");
-  if (chip && !calmo.matches) {
-    const heroi = um(".hero"), arte = um(".hero-art"); let a = 0, v = 0, dedo = 0;
-    const acorda = relogio(heroi, dt => {
-      const rola = lim(scrollY / max(1, heroi.offsetHeight * .8), 0, 1) * .8, alvo = max(dedo, rola);
-      for (let s = dt; s > 1e-5; s -= 1 / 240) { const d = min(s, 1 / 240); v += ((alvo - a) * 150 - v * 13) * d; a += v * d; }
-      chip.style.setProperty("--abre", a.toFixed(4));
-      return dedo > 0 || abs(alvo - a) > .001 || abs(v) > .004;
+  /* Serviços: trilhas de circuito ligam cada frente ao chip. Apontar para uma frente acende a trilha e abre o chip. */
+  const central = um(".central");
+  if (central) {
+    const chip = um(".chip", central), trilhas = um(".trilhas", central), frentes = todos(".frente", central); let a = 0, v = 0, dedo = 0, foco = -1, tempo = 0, vez = 0, linhas = [];
+    const mede = () => {
+      const o = central.getBoundingClientRect(), c = chip.getBoundingClientRect(), tres = frentes[0].getBoundingClientRect().right < c.left + c.width * .3; linhas = []; trilhas.style.display = tres ? "" : "none"; if (!tres) return;
+      trilhas.setAttribute("viewBox", `0 0 ${o.width} ${o.height}`); const cx = c.left - o.left + c.width / 2, cy = c.top - o.top + c.height * .5, r = c.width / 2, k = 14;
+      // Cada trilha segue reta pelo título, desce no vão entre a coluna e o chip e entra de lado, com os cantos chanfrados.
+      trilhas.innerHTML = frentes.map((f, i) => {
+        const q = f.getBoundingClientRect(), t = um("h3", f).getBoundingClientRect(), s = i < 3 ? 1 : -1, n = i % 3 - 1, x = s > 0 ? q.left - o.left + larg(f) + 14 : q.left - o.left - 14, y = t.top - o.top + t.height / 2, vao = (s > 0 ? q.right : q.left) - o.left + s * (n ? 20 : 34), y2 = cy + n * r * .34 - (n ? 0 : r * .06), x2 = cx - s * r * (n < 0 ? .7 : n ? .74 : .78), d = Math.sign(y2 - y) || 1, reto = abs(y2 - y) < 2 * k + 2;
+        const p = reto ? `M${x} ${y}H${x2}` : s > 0 ? `M${x} ${y}H${max(x, vao - k)}L${vao} ${y + d * k}V${y2 - d * k}L${vao + k} ${y2}H${x2}` : `M${x} ${y}H${min(x, vao + k)}L${vao} ${y + d * k}V${y2 - d * k}L${vao - k} ${y2}H${x2}`;
+        return `<path class="fixa" d="${p}"/><path class="luz" d="${p}"/><circle cx="${x}" cy="${y}" r="6"/>`;
+      }).join("");
+      linhas = todos(".luz", trilhas).map(q => ({ q, l: q.getTotalLength(), fixa: q.previousElementSibling })); linhas.forEach(l => { l.q.style.strokeDasharray = "26 " + (l.l + 30); l.q.style.strokeDashoffset = 26; });
+    };
+    // largura do ícone com o texto do título
+    const larg = f => { const h = um("h3", f), r = document.createRange(); r.selectNodeContents(h); return r.getBoundingClientRect().right - h.getBoundingClientRect().left; };
+    const acorda = relogio(central, dt => {
+      tempo += dt; const alvo = max(dedo, foco >= 0 ? .75 : 0, .12 + .1 * sin(tempo * 1.1)); for (let s = dt; s > 1e-5; s -= 1 / 240) { const d = min(s, 1 / 240); v += ((alvo - a) * 90 - v * 13) * d; a += v * d; } chip.style.setProperty("--abre", a.toFixed(4));
+      vez += dt / 1.5; const k = floor(vez) % 6, f = vez % 1; linhas.forEach((l, i) => { const on = foco >= 0 ? i === foco : i === [0, 4, 2, 3, 1, 5][k]; l.q.style.strokeDashoffset = on ? 26 - (foco >= 0 ? (tempo * 1.4) % 1 : f) * (l.l + 30) : 26; l.fixa.classList.toggle("acesa", i === foco); });
+      return !calmo.matches;
     }, "0px");
-    addEventListener("scroll", acorda, { passive: true });
-    const montagem = um(".assembly", arte); let solta;
-    montagem.addEventListener("pointerdown", () => { dedo = 1; clearTimeout(solta); acorda(); });
-    ["pointerup", "pointercancel", "pointerleave"].forEach(n => montagem.addEventListener(n, () => { clearTimeout(solta); solta = setTimeout(() => { dedo = 0; acorda(); }, 420); }));
+    frentes.forEach((f, i) => { f.addEventListener("pointerenter", () => { foco = i; acorda(); }); f.addEventListener("pointerleave", () => foco = -1); f.addEventListener("focusin", () => foco = i); f.addEventListener("focusout", () => foco = -1); });
+    let solta; chip.addEventListener("pointerdown", () => { dedo = 1; clearTimeout(solta); acorda(); }); ["pointerup", "pointercancel", "pointerleave"].forEach(n => chip.addEventListener(n, () => { clearTimeout(solta); solta = setTimeout(() => dedo = 0, 500); }));
+    new ResizeObserver(mede).observe(central); document.fonts?.ready.then(mede);
   }
 
   /* Onda de luz na emenda das seções: muda de forma quando a demonstração muda. */
@@ -180,7 +191,7 @@ float e=1.5/uR;o=vec4(mix(t,c,smoothstep(1.-e,1.+e,l)),1.);}`;
   /* Pedido de orçamento. Nada é guardado no site: a mensagem sai pronta no WhatsApp ou no e-mail da pessoa. */
   const form = um("#form-orcamento");
   if (form) {
-    const zap = (form.dataset.whatsapp || "").replace(/\D/g, ""), email = form.dataset.email, estado = um(".form-estado"), botao = um("[type=submit] span", form);
+    const zap = (form.dataset.whatsapp || "").replace(/\D/g, ""), email = form.dataset.email, estado = um(".form-estado"), botao = um("[type=submit] span", form), copia = um("[data-copiar] span", form);
     if (zap) botao.textContent = "Enviar pelo WhatsApp";
     const texto = () => { const d = new FormData(form), v = n => String(d.get(n) || "").trim(); return `Olá! Quero um orçamento da RDTech.\n\nTipo de projeto: ${d.getAll("tipo").join(", ") || "Ainda não sei"}\nNome: ${v("nome")}\nNegócio: ${v("negocio") || "Não informado"}\nResponder em: ${v("retorno")}\n\nO que preciso:\n${v("ideia")}`; };
     form.addEventListener("submit", e => {
@@ -188,7 +199,7 @@ float e=1.5/uR;o=vec4(mix(t,c,smoothstep(1.-e,1.+e,l)),1.);}`;
       if (zap) open(`https://wa.me/${zap}?text=${encodeURIComponent(t)}`, "_blank", "noopener"); else location.href = `mailto:${email}?subject=${encodeURIComponent("Pedido de orçamento")}&body=${encodeURIComponent(t.replace(/\n/g, "\r\n"))}`;
       estado.hidden = false; um("p", estado).textContent = zap ? "O WhatsApp abriu com o pedido pronto. Falta só tocar em enviar." : `Seu aplicativo de e-mail abriu com o pedido pronto. Falta só enviar. Se nada abriu, copie o pedido e mande para ${email}.`;
     });
-    um("[data-copiar]").addEventListener("click", async e => { if (!form.reportValidity()) return; const b = e.currentTarget; try { await navigator.clipboard.writeText(texto()); b.textContent = "Pedido copiado"; } catch { b.textContent = "Não deu para copiar"; } estado.hidden = false; um("p", estado).textContent = `Cole a mensagem num e-mail para ${email}.`; setTimeout(() => b.textContent = "Copiar o pedido", 3200); });
+    um("[data-copiar]").addEventListener("click", async () => { if (!form.reportValidity()) return; const b = copia; try { await navigator.clipboard.writeText(texto()); b.textContent = "Pedido copiado"; } catch { b.textContent = "Não deu para copiar"; } estado.hidden = false; um("p", estado).textContent = `Cole a mensagem num e-mail para ${email}.`; setTimeout(() => b.textContent = "Copiar o pedido", 3200); });
     const p = new URLSearchParams(location.search).get("projeto"); if (p) { const i = todos("[name=tipo]", form).find(q => q.dataset.chave === p); if (i) i.checked = true; }
   }
 })();

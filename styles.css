@@ -205,7 +205,7 @@ p a:not(.button):hover, .content-page a:hover { color: var(--teal); }
 }
 .nav-cta svg { width: 1rem; height: 1rem; color: var(--mint); }
 .nav-cta:hover { background-color: #123a3e; border-color: var(--mint); }
-.nav-cta:hover svg, .contact-methods a:hover svg { transform: translate(2px,-2px); }
+.contact-methods a:hover svg { transform: translate(2px,-2px); }
 
 /* Atuação e organização */
 .services { background: #e9f1ef; }
@@ -290,7 +290,7 @@ p a:not(.button):hover, .content-page a:hover { color: var(--teal); }
   font-size: .85rem;
 }
 .footer-base nav { gap: 1.6rem; }
-.to-top, .motion-toggle {
+.to-top {
   width: 42px;
   height: 42px;
   border-radius: 50%;
@@ -301,7 +301,7 @@ p a:not(.button):hover, .content-page a:hover { color: var(--teal); }
   color: #e8fffb;
   transition: background-color .3s;
 }
-.to-top:hover, .motion-toggle:hover { background: #205351; }
+.to-top:hover { background: #205351; }
 
 /* Contato */
 .contact-hero { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); }

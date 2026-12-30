@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>RDTech | Desenvolvimento de apps, sites, sistemas e jogos</title>
-    <meta name="description" content="A RDTech desenvolve apps, sites, sistemas e jogos sob medida. Teste as demonstrações, conheça os projetos e peça um orçamento.">
+    <meta name="description" content="A RDTech é uma empresa de desenvolvimento de software. Criamos apps, sites, sistemas, bots de WhatsApp e jogos sob medida. Teste as demonstrações e peça um orçamento.">
     <meta name="robots" content="index, follow">
     <meta name="theme-color" content="#06191e">
     <link rel="canonical" href="https://www.rdtech.dev.br/">
@@ -12,26 +12,28 @@
     <meta property="og:site_name" content="RDTech">
     <meta property="og:locale" content="pt_BR">
     <meta property="og:title" content="RDTech | Desenvolvimento de apps, sites, sistemas e jogos">
-    <meta property="og:description" content="A RDTech desenvolve apps, sites, sistemas e jogos sob medida. Teste as demonstrações, conheça os projetos e peça um orçamento.">
+    <meta property="og:description" content="A RDTech é uma empresa de desenvolvimento de software. Criamos apps, sites, sistemas, bots de WhatsApp e jogos sob medida. Teste as demonstrações e peça um orçamento.">
     <meta property="og:url" content="https://www.rdtech.dev.br/">
-    <meta property="og:image" content="https://www.rdtech.dev.br/assets/rdtech-og-2027.jpg">
+    <meta property="og:image" content="https://www.rdtech.dev.br/assets/rdtech-software.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="RDTech: seu negócio no celular do cliente">
+    <meta property="og:image:alt" content="RDTech, desenvolvimento de apps, sites e sistemas sob medida">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="RDTech | Desenvolvimento de apps, sites, sistemas e jogos">
-    <meta name="twitter:description" content="A RDTech desenvolve apps, sites, sistemas e jogos sob medida. Teste as demonstrações, conheça os projetos e peça um orçamento.">
-    <meta name="twitter:image" content="https://www.rdtech.dev.br/assets/rdtech-og-2027.jpg">
+    <meta name="twitter:description" content="A RDTech é uma empresa de desenvolvimento de software. Criamos apps, sites, sistemas, bots de WhatsApp e jogos sob medida. Teste as demonstrações e peça um orçamento.">
+    <meta name="twitter:image" content="https://www.rdtech.dev.br/assets/rdtech-software.jpg">
     <link rel="icon" href="/assets/rdtech-icon.png" type="image/png">
     <link rel="apple-touch-icon" href="/assets/rdtech-icon.png">
     <link rel="preload" href="/assets/manrope-700.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="/assets/rd-camada-2.webp" as="image">
+    <link rel="preload" href="/assets/jetbrains-mono-400.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/styles.css">
     <link rel="stylesheet" href="/catalogo.css">
     <link rel="stylesheet" href="/inicio.css">
     <script src="/catalogo.js" defer></script>
+    <script src="/abertura.js" defer></script>
     <script src="/efeitos.js" defer></script>
-    <script src="/demos.js" defer></script>
+    <script src="/cenas.js" defer></script>
+    <script src="/sistema.js" defer></script>
     <!-- Search Console: prefira verificar rdtech.dev.br como propriedade de domínio via DNS TXT. Se usar tag HTML, cole a meta tag exata do Google aqui. -->
     <script type="application/ld+json">
       {
@@ -74,7 +76,7 @@
         "@type": "ItemList",
         "name": "Projetos da RDTech",
         "url": "https://www.rdtech.dev.br/#produtos",
-        "numberOfItems": 9,
+        "numberOfItems": 7,
         "itemListElement": [
           {
             "@type": "ListItem",
@@ -115,18 +117,6 @@
           {
             "@type": "ListItem",
             "position": 7,
-            "name": "GOVRP",
-            "url": "https://www.rdtech.dev.br/produtos/govrp/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 8,
-            "name": "Hardware Diagnostics",
-            "url": "https://www.rdtech.dev.br/produtos/hardware-diagnostics/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 9,
             "name": "AutoTEC Plus",
             "url": "https://www.rdtech.dev.br/produtos/autotec-plus/"
           }
@@ -216,7 +206,7 @@
           <a href="/#atuacao">Serviços</a>
           <a href="/#produtos">Projetos</a>
           <a href="/#como-funciona">Como funciona</a>
-          <a href="/#orcamento" class="nav-cta">Pedir orçamento <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          <a href="/#orcamento" class="nav-cta"><svg aria-hidden="true"><use href="/assets/icones.svg#messages-square"/></svg>Pedir orçamento</a>
         </div>
       </nav>
       <span class="reading-progress" aria-hidden="true"></span>
@@ -226,13 +216,15 @@
       <section class="hero" aria-labelledby="hero-title">
         <div class="section hero-frame">
           <div class="hero-content">
-            <p class="eyebrow">Desenvolvimento de software</p>
-            <h1 id="hero-title"><span>Seu negócio no</span> <span><em>celular do cliente.</em></span></h1>
-            <p class="hero-copy">A RDTech desenvolve apps, sites, sistemas e jogos sob medida. Você conta o que precisa, a gente cria, coloca no ar e continua cuidando.</p>
+            <h1 id="hero-title">Apps, sites e sistemas <em>sob medida</em></h1>
+            <p class="hero-copy">A RDTech é uma empresa de desenvolvimento de software. A gente projeta, programa, publica e continua cuidando do sistema que o seu negócio precisa.</p>
             <div class="hero-actions">
-              <a class="button button-primary" href="#orcamento">Pedir orçamento <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-              <a class="button button-secondary" href="#demonstracoes">Ver funcionando <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+              <a class="button button-primary" href="#orcamento"><svg aria-hidden="true"><use href="/assets/icones.svg#messages-square"/></svg>Pedir orçamento</a>
+              <a class="button button-secondary" href="#demonstracoes"><svg aria-hidden="true"><use href="/assets/icones.svg#mouse-pointer-click"/></svg>Testar um sistema</a>
             </div>
+            <ul class="entregas" aria-label="O que entregamos">
+              <li><svg aria-hidden="true"><use href="/assets/icones.svg#smartphone"/></svg>Aplicativos</li><li><svg aria-hidden="true"><use href="/assets/icones.svg#globe"/></svg>Sites</li><li><svg aria-hidden="true"><use href="/assets/icones.svg#layout-dashboard"/></svg>Painéis</li><li><svg aria-hidden="true"><use href="/assets/icones.svg#bot"/></svg>Bots</li><li><svg aria-hidden="true"><use href="/assets/icones.svg#gamepad-2"/></svg>Jogos</li>
+            </ul>
           </div>
           <div class="hero-art">
             <svg class="traces" aria-hidden="true" viewBox="0 0 960 700" fill="none">
@@ -274,14 +266,20 @@
               <path d="M374 302 67 197v-48L-72 99" pathLength="100"/>
             </g>
           </svg>
-            <div class="assembly" aria-hidden="true">
-              <div class="chip">
-                <img class="base" src="/assets/rd-camada-0.webp" width="1080" height="1080" alt="" draggable="false">
-                <img class="core" src="/assets/rd-camada-1.webp" width="1080" height="1080" alt="" draggable="false">
-                <img class="cover" src="/assets/rd-camada-2.webp" width="1080" height="1080" alt="" draggable="false" fetchpriority="high">
+            <div class="oficina no-ar" data-aba="app">
+              <div class="experimente">
+                <label for="nome-negocio"><svg aria-hidden="true"><use href="/assets/icones.svg#store"/></svg><span class="visually-hidden">Nome do seu negócio</span><input id="nome-negocio" maxlength="24" autocomplete="off" spellcheck="false" placeholder="Nome do seu negócio"></label>
+                <div class="tintas" role="group" aria-label="Cor"><svg aria-hidden="true"><use href="/assets/icones.svg#palette"/></svg><button type="button" data-cor="menta" aria-label="Menta" aria-pressed="true"></button><button type="button" data-cor="laranja" aria-label="Laranja" aria-pressed="false"></button><button type="button" data-cor="azul" aria-label="Azul" aria-pressed="false"></button><button type="button" data-cor="rosa" aria-label="Rosa" aria-pressed="false"></button></div>
               </div>
+              <div class="editor">
+                <div class="arquivos" role="tablist" aria-label="Parte do sistema">
+                  <button type="button" role="tab" id="arq-app" data-k="app" aria-controls="editor-codigo" aria-selected="true"><svg aria-hidden="true"><use href="/assets/icones.svg#smartphone"/></svg><span>app.dart</span></button><button type="button" role="tab" id="arq-site" data-k="site" aria-controls="editor-codigo" aria-selected="false" tabindex="-1"><svg aria-hidden="true"><use href="/assets/icones.svg#globe"/></svg><span>site.tsx</span></button><button type="button" role="tab" id="arq-bot" data-k="bot" aria-controls="editor-codigo" aria-selected="false" tabindex="-1"><svg aria-hidden="true"><use href="/assets/icones.svg#bot"/></svg><span>bot.ts</span></button><button type="button" role="tab" id="arq-painel" data-k="painel" aria-controls="editor-codigo" aria-selected="false" tabindex="-1"><svg aria-hidden="true"><use href="/assets/icones.svg#chart-column"/></svg><span>painel.sql</span></button>
+                </div>
+                <div class="editor-codigo" id="editor-codigo" role="tabpanel" aria-labelledby="arq-app"><ol class="codigo"><li class="escrita"><span class="c">class </span><span class="t">Inicio </span><span class="c">extends </span><span class="t">StatelessWidget</span><span class="o"> {</span></li><li class="escrita"><span class="t">  Widget </span><span class="f">build</span><span class="o">(context) =&gt; </span><span class="t">Tela</span><span class="o">(</span></li><li class="escrita"><span class="o">    marca: </span><span class="s">'</span><span class="n" data-inteiro="1">Seu negócio</span><span class="s">'</span><span class="o">,</span></li><li class="escrita"><span class="o">    cor: </span><span class="t">Cores</span><span class="o">.</span><span class="k" data-inteiro="1">menta</span><span class="o">,</span></li><li class="escrita"><span class="o">    itens: [</span></li><li class="escrita"><span class="t">      Busca</span><span class="o">(dica: </span><span class="s">'O que você procura?'</span><span class="o">),</span></li><li class="escrita"><span class="t">      Destaque</span><span class="o">(</span><span class="s">'Novidade da semana'</span><span class="o">),</span></li><li class="escrita"><span class="t">      Lista</span><span class="o">(produtos, aoTocar: sacola.</span><span class="f">poe</span><span class="o">),</span></li><li class="escrita"><span class="t">      Botao</span><span class="o">(</span><span class="s">'Fazer pedido'</span><span class="o">),</span></li><li class="escrita"><span class="o">    ],</span></li><li class="escrita"><span class="o">  );</span></li><li class="escrita agora"><span class="o">}</span></li></ol></div>
+                <p class="terminal"><svg aria-hidden="true"><use href="/assets/icones.svg#terminal"/></svg><span class="terminal-fala ok"><svg aria-hidden="true"><use href="/assets/icones.svg#circle-check"></use></svg><span>Publicado na Play Store</span></span></p>
+              </div>
+              <div class="previa" aria-hidden="true"><div class="pv-app"><div class="pv-barra"><i>9:41</i><svg aria-hidden="true"><use href="/assets/icones.svg#signal"></use></svg><svg aria-hidden="true"><use href="/assets/icones.svg#wifi"></use></svg><svg aria-hidden="true"><use href="/assets/icones.svg#battery-full"></use></svg></div><header data-l="2" class="dentro"><span><svg aria-hidden="true"><use href="/assets/icones.svg#store"></use></svg></span><strong data-nome="">Seu negócio</strong><svg aria-hidden="true"><use href="/assets/icones.svg#bell"></use></svg></header><p class="pv-busca dentro" data-l="5"><svg aria-hidden="true"><use href="/assets/icones.svg#search"></use></svg>O que você procura?</p><div class="pv-destaque dentro" data-l="6"><strong>Novidade da semana</strong><em><svg aria-hidden="true"><use href="/assets/icones.svg#arrow-right"></use></svg></em><svg aria-hidden="true"><use href="/assets/icones.svg#gift"></use></svg></div><ul data-l="7" class="dentro"><li><svg aria-hidden="true"><use href="/assets/icones.svg#shopping-bag"></use></svg><i></i><b>R$ 49</b><svg aria-hidden="true"><use href="/assets/icones.svg#plus"></use></svg></li><li><svg aria-hidden="true"><use href="/assets/icones.svg#package"></use></svg><i></i><b>R$ 72</b><svg aria-hidden="true"><use href="/assets/icones.svg#plus"></use></svg></li><li><svg aria-hidden="true"><use href="/assets/icones.svg#tag"></use></svg><i></i><b>R$ 35</b><svg aria-hidden="true"><use href="/assets/icones.svg#plus"></use></svg></li></ul><p class="pv-botao dentro" data-l="8"><svg aria-hidden="true"><use href="/assets/icones.svg#shopping-cart"></use></svg>Fazer pedido</p></div></div>
             </div>
-            <button class="motion-toggle" type="button" aria-label="Pausar animação" title="Pausar animação" hidden><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 5h3v14H7zM14 5h3v14h-3z"/></svg><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m7 4 13 8-13 8z"/></svg></button>
           </div>
         </div>
       </section>
@@ -289,106 +287,90 @@
       <section class="demonstracoes" id="demonstracoes" aria-labelledby="demo-title">
         <div class="section">
           <div class="demo-topo">
-            <h2 id="demo-title">Mexa num app antes de pedir o seu<span>.</span></h2>
-            <p>Escolha um tipo de negócio e faça um pedido no celular. Veja a confirmação chegar para o cliente e a venda entrar no painel do dono.</p>
+            <div>
+              <h2 id="demo-title">Teste o app e o painel trabalhando juntos<span>.</span></h2>
+              <p>Faça um pedido no celular e acompanhe no painel do dono. Mude um preço no painel e veja o app mudar. Se preferir, assista ao caminho inteiro.</p>
+            </div>
+            <button type="button" class="button ver-guia" data-guia hidden></button>
           </div>
           <noscript><p class="sem-script">As demonstrações precisam do JavaScript ligado. Sem ele, veja os <a href="#produtos">projetos prontos</a>.</p></noscript>
-          <div class="bancada" data-cena="lanche">
+          <svg hidden><g id="qr-exemplo"><path fill="currentColor" d="M0 0h7v1h-7zM10 0h1v1h-1zM13 0h1v1h-1zM16 0h1v1h-1zM18 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM9 1h1v1h-1zM12 1h1v1h-1zM15 1h2v1h-2zM18 1h1v1h-1zM24 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM8 2h1v1h-1zM10 2h2v1h-2zM18 2h1v1h-1zM20 2h3v1h-3zM24 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h3v1h-3zM12 3h2v1h-2zM15 3h1v1h-1zM18 3h1v1h-1zM20 3h3v1h-3zM24 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM8 4h1v1h-1zM10 4h4v1h-4zM16 4h1v1h-1zM18 4h1v1h-1zM20 4h3v1h-3zM24 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM11 5h6v1h-6zM18 5h1v1h-1zM24 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h7v1h-7zM8 7h1v1h-1zM10 7h3v1h-3zM15 7h2v1h-2zM0 8h1v1h-1zM2 8h5v1h-5zM9 8h1v1h-1zM12 8h4v1h-4zM18 8h5v1h-5zM0 9h1v1h-1zM2 9h2v1h-2zM5 9h1v1h-1zM7 9h1v1h-1zM11 9h1v1h-1zM16 9h2v1h-2zM19 9h1v1h-1zM23 9h1v1h-1zM1 10h1v1h-1zM3 10h1v1h-1zM6 10h1v1h-1zM8 10h1v1h-1zM14 10h2v1h-2zM17 10h5v1h-5zM23 10h2v1h-2zM1 11h4v1h-4zM9 11h1v1h-1zM11 11h1v1h-1zM15 11h3v1h-3zM19 11h1v1h-1zM24 11h1v1h-1zM4 12h3v1h-3zM8 12h2v1h-2zM12 12h9v1h-9zM22 12h3v1h-3zM0 13h3v1h-3zM5 13h1v1h-1zM8 13h3v1h-3zM12 13h1v1h-1zM16 13h2v1h-2zM19 13h1v1h-1zM21 13h1v1h-1zM23 13h1v1h-1zM0 14h1v1h-1zM5 14h3v1h-3zM9 14h1v1h-1zM14 14h2v1h-2zM17 14h5v1h-5zM23 14h2v1h-2zM0 15h1v1h-1zM3 15h3v1h-3zM10 15h2v1h-2zM14 15h4v1h-4zM19 15h2v1h-2zM24 15h1v1h-1zM0 16h1v1h-1zM2 16h2v1h-2zM6 16h1v1h-1zM8 16h13v1h-13zM22 16h1v1h-1zM8 17h1v1h-1zM11 17h2v1h-2zM14 17h3v1h-3zM20 17h2v1h-2zM0 18h7v1h-7zM10 18h1v1h-1zM12 18h3v1h-3zM16 18h1v1h-1zM18 18h1v1h-1zM20 18h1v1h-1zM22 18h3v1h-3zM0 19h1v1h-1zM6 19h1v1h-1zM8 19h5v1h-5zM16 19h1v1h-1zM20 19h2v1h-2zM0 20h1v1h-1zM2 20h3v1h-3zM6 20h1v1h-1zM8 20h3v1h-3zM13 20h1v1h-1zM15 20h6v1h-6zM22 20h1v1h-1zM0 21h1v1h-1zM2 21h3v1h-3zM6 21h1v1h-1zM8 21h1v1h-1zM11 21h1v1h-1zM13 21h1v1h-1zM15 21h2v1h-2zM18 21h1v1h-1zM20 21h5v1h-5zM0 22h1v1h-1zM2 22h3v1h-3zM6 22h1v1h-1zM8 22h1v1h-1zM10 22h1v1h-1zM12 22h4v1h-4zM21 22h2v1h-2zM24 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM9 23h4v1h-4zM16 23h2v1h-2zM19 23h3v1h-3zM24 23h1v1h-1zM0 24h7v1h-7zM8 24h1v1h-1zM10 24h1v1h-1zM12 24h3v1h-3zM19 24h6v1h-6z"/></g></svg>
+          <div class="bancada" data-n="lanche" data-lado="app">
             <div class="negocios" role="tablist" aria-label="Tipo de negócio">
-              <button type="button" role="tab" id="aba-lanche" data-cena="lanche" aria-controls="aparelho" aria-selected="true"><strong>Lanchonete</strong><span>O cliente monta o lanche e vê cada camada cair no lugar.</span></button>
-              <button type="button" role="tab" id="aba-pizza" data-cena="pizza" aria-controls="aparelho" aria-selected="false" tabindex="-1"><strong>Pizzaria</strong><span>Meio a meio, com o recheio de cada metade e o preço certo.</span></button>
-              <button type="button" role="tab" id="aba-roupa" data-cena="roupa" aria-controls="aparelho" aria-selected="false" tabindex="-1"><strong>Loja de roupas</strong><span>Uma arara para passar com o dedo, trocar a cor e levar.</span></button>
-              <button type="button" role="tab" id="aba-estudio" data-cena="estudio" aria-controls="aparelho" aria-selected="false" tabindex="-1"><strong>Estúdio com hora marcada</strong><span>Serviço, dia e horário em três toques, sem troca de mensagens.</span></button>
+              <button type="button" role="tab" id="aba-lanche" data-n="lanche" aria-controls="aparelho" aria-selected="true"><svg aria-hidden="true"><use href="/assets/icones.svg#sandwich"/></svg><span><strong>Lanchonete</strong><small>Cardápio, pedido e entrega</small></span></button>
+              <button type="button" role="tab" id="aba-pizza" data-n="pizza" aria-controls="aparelho" aria-selected="false" tabindex="-1"><svg aria-hidden="true"><use href="/assets/icones.svg#pizza"/></svg><span><strong>Pizzaria</strong><small>Meio a meio e mapa</small></span></button>
+              <button type="button" role="tab" id="aba-roupa" data-n="roupa" aria-controls="aparelho" aria-selected="false" tabindex="-1"><svg aria-hidden="true"><use href="/assets/icones.svg#shirt"/></svg><span><strong>Loja de roupas</strong><small>Arara, provador e sacola</small></span></button>
+              <button type="button" role="tab" id="aba-estudio" data-n="estudio" aria-controls="aparelho" aria-selected="false" tabindex="-1"><svg aria-hidden="true"><use href="/assets/icones.svg#calendar-heart"/></svg><span><strong>Estúdio</strong><small>Agenda e fidelidade</small></span></button>
             </div>
+            <div class="lados" role="group" aria-label="Escolha o lado do sistema"><button type="button" data-lado="app" aria-pressed="true"><svg aria-hidden="true"><use href="/assets/icones.svg#smartphone"/></svg>App do cliente</button><button type="button" data-lado="painel" aria-pressed="false"><svg aria-hidden="true"><use href="/assets/icones.svg#layout-dashboard"/></svg>Painel do dono<b hidden><span class="visually-hidden">novidade</span></b></button></div>
             <div class="aparelho" id="aparelho" role="tabpanel" aria-labelledby="aba-lanche">
-              <div class="visor">
-                <canvas class="tela-viva" aria-hidden="true"></canvas>
-                <div class="cesta" aria-hidden="true"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 8h12l1.2 13H4.8zM9 10V6a3 3 0 0 1 6 0v4"/></svg><b>0</b></div>
-                <button type="button" class="aviso-topo" hidden><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4zM8 9h8M8 12h5"/></svg><span class="aviso-corpo"><strong></strong><small>Toque para ver a mensagem e o painel</small></span></button>
-                <div class="cartao-hora" hidden>
-                  <div class="cartao-papel">
-                    <strong data-cartao-servico>Fio a fio</strong>
-                    <div class="cartao-data"><b data-cartao-dia>2</b><span><i data-cartao-semana>sexta-feira</i><i data-cartao-mes>janeiro</i></span></div>
-                    <span data-cartao-hora>Das 14:00 às 15:30</span>
-                    <span class="cartao-selo"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg></span>
-                  </div>
-                </div>
-              </div>
-              <div class="comandos" data-painel="lanche">
-                <p class="comando-nome">Seu lanche <b data-preco>R$ 21,00</b></p>
-                <div class="fichas" role="group" aria-label="Ingredientes"><button type="button" data-extra="salada" aria-pressed="true">Salada</button><button type="button" data-extra="queijo" aria-pressed="true">Queijo</button><button type="button" data-extra="bacon" aria-pressed="false">Bacon</button><button type="button" data-extra="ovo" aria-pressed="false">Ovo</button><button type="button" data-extra="cheddar" aria-pressed="false">Cheddar</button></div>
-                <button type="button" class="pedir" data-pede>Colocar na sacola</button>
-              </div>
-              <div class="comandos" data-painel="pizza" hidden>
-                <p class="comando-nome"><span class="metades" role="group" aria-label="Metade da pizza"><button type="button" data-meia="0" aria-pressed="true">1ª metade</button><button type="button" data-meia="1" aria-pressed="false">2ª metade</button></span> <b data-preco>R$ 52,00</b></p>
-                <div class="fichas" role="group" aria-label="Sabor da metade"><button type="button" data-sabor="calabresa" aria-pressed="true">Calabresa</button><button type="button" data-sabor="margherita" aria-pressed="false">Margherita</button><button type="button" data-sabor="frango" aria-pressed="false">Frango</button><button type="button" data-sabor="portuguesa" aria-pressed="false">Portuguesa</button><button type="button" data-sabor="champignon" aria-pressed="false">Champignon</button></div>
-                <button type="button" class="pedir" data-pede>Pedir a pizza</button>
-              </div>
-              <div class="comandos" data-painel="roupa" hidden>
-                <p class="comando-nome"><span data-peca>Camiseta lisa</span> <b data-preco>R$ 59,90</b></p>
-                <div class="arara-linha"><button type="button" data-anda="-1" aria-label="Peça anterior"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><div class="amostras" role="group" aria-label="Cor"></div><button type="button" data-anda="1" aria-label="Próxima peça"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
-                <button type="button" class="pedir" data-pede>Colocar na sacola</button>
-              </div>
-              <div class="comandos" data-painel="estudio" hidden>
-                <div class="fichas" role="group" aria-label="Serviço"><button type="button" data-servico="fio" aria-pressed="true">Fio a fio</button><button type="button" data-servico="volume" aria-pressed="false">Volume</button><button type="button" data-servico="molhado" aria-pressed="false">Efeito molhado</button></div>
-                <div class="agenda"><div class="dias" role="group" aria-label="Dia"></div><div class="horas" role="group" aria-label="Horário"><button type="button" data-hora="9:00" aria-pressed="false">9:00</button><button type="button" data-hora="11:00" aria-pressed="false">11:00</button><button type="button" data-hora="14:00" aria-pressed="true">14:00</button><button type="button" data-hora="16:30" aria-pressed="false">16:30</button></div></div>
-                <button type="button" class="pedir" data-pede>Confirmar por <b data-preco>R$ 130,00</b></button>
+              <div class="tela" data-tema="lanche">
+                <div class="status" aria-hidden="true"><b data-relogio></b><i></i><svg aria-hidden="true"><use href="/assets/icones.svg#signal"/></svg><svg aria-hidden="true"><use href="/assets/icones.svg#wifi"/></svg><svg aria-hidden="true"><use href="/assets/icones.svg#battery-full"/></svg></div>
+                <div class="folha"></div>
+                <div class="vivo" hidden><div class="palco"><canvas class="tela-viva" aria-hidden="true"></canvas><button type="button" class="cesta" data-vai="sacola" aria-label="Abrir a sacola"><svg aria-hidden="true"><use href="/assets/icones.svg#shopping-bag"/></svg><b>0</b></button></div><div class="controles"></div></div>
+                <div class="rastreio" hidden><canvas class="tela-rastreio" aria-hidden="true"></canvas><div class="rastreio-info"></div><div class="rastreio-vazio vazia"><svg aria-hidden="true"><use href="/assets/icones.svg#receipt"/></svg><strong>Nenhum pedido ainda</strong><p>Quando você fizer um, ele aparece aqui em tempo real.</p><button type="button" class="forte" data-vai="inicio"><svg aria-hidden="true"><use href="/assets/icones.svg#arrow-left"/></svg>Voltar ao início</button></div></div>
+                <div class="pix-folha" hidden></div>
+                <button type="button" class="aviso-topo" hidden></button>
+                <div class="nav-app" role="group" aria-label="Telas do app"></div>
               </div>
             </div>
-            <div class="chegada">
-              <div class="mensagem">
-                <h3>O cliente recebe no WhatsApp</h3>
-                <p class="vazio">A confirmação aparece aqui assim que o pedido sai do celular.</p>
-                <div class="fala" hidden><p></p><time></time></div>
-              </div>
-              <div class="painel-dono">
-                <h3>O dono acompanha no painel</h3>
-                <div class="numeros"><p><span>Vendas de hoje</span><b data-vendas>R$ 0,00</b></p><p><span>Pedidos</span><b data-pedidos>0</b></p></div>
-                <div class="barras" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-                <p class="vazio">Nenhum pedido ainda. Faça o primeiro no celular.</p>
-                <ul class="ultimos"></ul>
-              </div>
+            <div class="painel" role="group" aria-label="Painel do dono">
+              <div class="painel-topo"><p class="painel-nome"><span class="app-marca"></span><strong></strong><small>Painel do dono</small></p><button type="button" class="loja-aberta" role="switch" data-abre aria-checked="true"><span>Loja aberta</span><i></i></button></div>
+              <div class="painel-menu" role="group" aria-label="Partes do painel"></div>
+              <div class="painel-corpo"></div>
             </div>
             <p class="visually-hidden aviso-demo" role="status"></p>
-            <svg class="fio" aria-hidden="true"><g data-trecho><path class="halo"/><path class="linha"/><g class="conta"><circle r="13"/><circle r="7"/><circle r="3.4"/></g></g><g data-trecho><path class="halo"/><path class="linha"/><g class="conta"><circle r="13"/><circle r="7"/><circle r="3.4"/></g></g></svg>
+            <svg class="fio" aria-hidden="true"><path class="halo"/><path class="linha"/><g class="conta"><circle r="13"/><circle r="7"/><circle r="3.4"/></g></svg>
+            <span class="dedo" aria-hidden="true" hidden></span>
           </div>
-          <p class="demo-nota">Marcas, preços e números desta demonstração são de exemplo. O seu app sai com a sua marca, o seu catálogo e as suas regras.</p>
+          <p class="demo-nota">Marcas, preços e números são de exemplo, e nenhum pedido ou pagamento sai desta página. O seu sistema leva a sua marca, os seus produtos e as suas regras.</p>
         </div>
         <svg class="onda-luz" aria-hidden="true" viewBox="0 0 1000 110" preserveAspectRatio="none"><path class="l1"/><path class="l2"/><path class="l3"/><path class="papel"/><path class="fita"/></svg>
       </section>
 
       <section class="services" id="atuacao" aria-labelledby="atuacao-title">
-        <div class="section services-grid">
-          <div class="service-heading">
-            <h2 id="atuacao-title">O que desenvolvemos<span>.</span></h2>
-            <p>Cada projeto começa pelo problema que ele precisa resolver. Pode ser só um site, só um app, ou tudo ligado: app, WhatsApp e painel trabalhando juntos.</p>
-            <a class="button button-primary" href="#orcamento">Pedir orçamento <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+        <div class="section">
+          <div class="frentes-topo">
+            <h2 id="atuacao-title">O que a RDTech desenvolve<span>.</span></h2>
+            <p>Pode ser só um site ou só um app. Quando o negócio cresce, as partes se ligam no mesmo sistema.</p>
           </div>
-          <div class="feature-grid">
-            <details class="feature-item" name="servicos" open>
-              <summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 2h10a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1M11 18.5h2"/></svg>Aplicativos<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary>
-              <p>Apps para Android, computador e TV, com pedidos, agenda, pagamento ou o que a sua operação pedir. A publicação na Play Store também fica com a gente. <span class="exemplos">Veja: <a href="/produtos/carro-das-delicias/">Carro das Delícias</a>, <a href="/produtos/quantum-player/">Quantum Player</a>.</span></p>
-            </details>
-            <details class="feature-item" name="servicos">
-              <summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 4h20v16H2zM2 9h20M5 6.5h.1M8 6.5h.1M11 6.5h.1"/></svg>Sites e plataformas<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary>
-              <p>Do site de apresentação à plataforma com busca, cadastro e área do cliente. Funciona no celular e no computador e já nasce pronto para o Google encontrar. <span class="exemplos">Veja: <a href="/produtos/mundo-da-informatica/">Mundo da Informática</a>, <a href="/produtos/govrp/">GOVRP</a>.</span></p>
-            </details>
-            <details class="feature-item" name="servicos">
-              <summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3v18h18M7 16v-4M12 16V7M17 16v-7"/></svg>Sistemas e painéis<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary>
-              <p>Pedidos, vendas, estoque e agenda no mesmo lugar, com os números do dia para você decidir sem abrir planilha. <span class="exemplos">Veja: <a href="#demonstracoes">o painel da demonstração</a>.</span></p>
-            </details>
-            <details class="feature-item" name="servicos">
-              <summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4zM8 9h8M8 12h5"/></svg>Atendimento no WhatsApp<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary>
-              <p>Confirmação de pedido, lembrete de horário e aviso de entrega saem sozinhos, ligados ao seu sistema. <span class="exemplos">Veja: <a href="#demonstracoes">a mensagem da demonstração</a>.</span></p>
-            </details>
-            <details class="feature-item" name="servicos">
-              <summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 7h8a5 5 0 0 1 5 5v1a4 4 0 0 1-7 2.6h-4A4 4 0 0 1 3 13v-1a5 5 0 0 1 5-5ZM8 10v4M6 12h4M16 11h.1M17.5 13h.1"/></svg>Jogos<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary>
-              <p>Jogos para celular e computador, com mapas, simulação e visual próprio. <span class="exemplos">Veja: <a href="/produtos/mandato/">Mandato</a>, <a href="/produtos/lafac/">LaFAC</a>, <a href="/produtos/verso/">Verso</a>.</span></p>
-            </details>
-            <details class="feature-item" name="servicos">
-              <summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h18v12H3zM8 21h8M12 16v5"/></svg>Programas e automação<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary>
-              <p>Programas para computador que fazem sozinhos aquele trabalho repetido de todo dia. <span class="exemplos">Veja: <a href="/produtos/autotec-plus/">AutoTEC Plus</a>, <a href="/produtos/hardware-diagnostics/">Hardware Diagnostics</a>.</span></p>
-            </details>
+          <div class="central">
+            <svg class="trilhas" aria-hidden="true"></svg>
+            <article class="frente" data-f="app">
+              <h3><svg aria-hidden="true"><use href="/assets/icones.svg#smartphone"/></svg>Aplicativos</h3>
+              <p>Apps para Android, computador e TV, com pedidos, agenda, pagamento e notificação. A publicação na Play Store fica com a gente.</p>
+              <p class="exemplos"><a href="/produtos/carro-das-delicias/">Carro das Delícias</a> <a href="/produtos/quantum-player/">Quantum Player</a></p>
+            </article>
+            <article class="frente" data-f="site">
+              <h3><svg aria-hidden="true"><use href="/assets/icones.svg#globe"/></svg>Sites e plataformas</h3>
+              <p>Do site de apresentação à plataforma com busca, cadastro, planos e área do cliente. Rápidos no celular e prontos para o Google.</p>
+              <p class="exemplos"><a href="/produtos/mundo-da-informatica/">Mundo da Informática</a></p>
+            </article>
+            <article class="frente" data-f="sistema">
+              <h3><svg aria-hidden="true"><use href="/assets/icones.svg#layout-dashboard"/></svg>Sistemas e painéis</h3>
+              <p>Pedidos, vendas, estoque e agenda no mesmo lugar, com os números do dia sem abrir planilha.</p>
+              <p class="exemplos"><a href="#demonstracoes">Testar o painel</a></p>
+            </article>
+            <div class="miolo"><div class="chip" aria-hidden="true"><img class="base" src="/assets/rd-camada-0.webp" width="1080" height="1080" alt="" draggable="false" loading="lazy"><img class="core" src="/assets/rd-camada-1.webp" width="1080" height="1080" alt="" draggable="false" loading="lazy"><img class="cover" src="/assets/rd-camada-2.webp" width="1080" height="1080" alt="" draggable="false" loading="lazy"></div></div>
+            <article class="frente" data-f="whatsapp">
+              <h3><svg aria-hidden="true"><use href="/assets/icones.svg#bot"/></svg>Bots de WhatsApp</h3>
+              <p>Confirmação de pedido, lembrete de horário e resposta automática, ligados ao seu sistema.</p>
+              <p class="exemplos"><a href="#demonstracoes">Conversar com o bot</a></p>
+            </article>
+            <article class="frente" data-f="jogo">
+              <h3><svg aria-hidden="true"><use href="/assets/icones.svg#gamepad-2"/></svg>Jogos</h3>
+              <p>Jogos para celular e computador, com mapa, simulação, física e visual próprio.</p>
+              <p class="exemplos"><a href="/produtos/mandato/">Mandato</a> <a href="/produtos/lafac/">LaFAC</a> <a href="/produtos/verso/">Verso</a></p>
+            </article>
+            <article class="frente" data-f="pc">
+              <h3><svg aria-hidden="true"><use href="/assets/icones.svg#monitor-cog"/></svg>Programas e automação</h3>
+              <p>Programas de computador que fazem sozinhos o trabalho repetido de todo dia.</p>
+              <p class="exemplos"><a href="/produtos/autotec-plus/">AutoTEC Plus</a></p>
+            </article>
+          </div>
+          <div class="bases">
+            <section aria-labelledby="liga-title"><h3 id="liga-title">Liga com o que você já usa</h3><ul><li><svg aria-hidden="true"><use href="/assets/icones.svg#message-circle"/></svg>WhatsApp</li><li><svg aria-hidden="true"><use href="/assets/icones.svg#qr-code"/></svg>Pix</li><li><svg aria-hidden="true"><use href="/assets/icones.svg#credit-card"/></svg>Cartão</li><li><svg aria-hidden="true"><use href="/assets/icones.svg#map-pin"/></svg>Mapas</li><li><svg aria-hidden="true"><use href="/assets/icones.svg#printer"/></svg>Impressora</li><li><svg aria-hidden="true"><use href="/assets/icones.svg#mail"/></svg>E-mail</li><li><svg aria-hidden="true"><use href="/assets/icones.svg#play"/></svg>Play Store</li><li><svg aria-hidden="true"><use href="/assets/icones.svg#link"/></svg>Seu domínio</li></ul></section>
+            <section aria-labelledby="feito-title"><h3 id="feito-title">Feito com</h3><dl><div><svg aria-hidden="true"><use href="/assets/icones.svg#smartphone"/></svg><dt>Flutter e Kotlin</dt><dd>apps</dd></div><div><svg aria-hidden="true"><use href="/assets/icones.svg#globe"/></svg><dt>TypeScript e Go</dt><dd>sites, bots e servidores</dd></div><div><svg aria-hidden="true"><use href="/assets/icones.svg#gamepad-2"/></svg><dt>C# e Unity</dt><dd>jogos</dd></div><div><svg aria-hidden="true"><use href="/assets/icones.svg#zap"/></svg><dt>Python</dt><dd>automação</dd></div><div><svg aria-hidden="true"><use href="/assets/icones.svg#database"/></svg><dt>PostgreSQL</dt><dd>banco de dados</dd></div></dl></section>
           </div>
         </div>
       </section>
@@ -397,14 +379,14 @@
         <div class="catalog-heading">
           <h2 id="produtos-title">Nossos projetos<span>.</span></h2>
           <div class="catalog-filters" role="group" aria-label="Filtrar projetos" hidden>
-            <button type="button" data-filter="todos" aria-pressed="true">Todos</button>
-            <button type="button" data-filter="apps" aria-pressed="false">Aplicativos</button>
-            <button type="button" data-filter="jogos" aria-pressed="false">Jogos</button>
-            <button type="button" data-filter="web" aria-pressed="false">Plataformas web</button>
-            <button type="button" data-filter="pc" aria-pressed="false">Para PC</button>
+            <button type="button" data-filter="todos" aria-pressed="true"><svg aria-hidden="true"><use href="/assets/icones.svg#layout-grid"/></svg>Todos</button>
+            <button type="button" data-filter="apps" aria-pressed="false"><svg aria-hidden="true"><use href="/assets/icones.svg#smartphone"/></svg>Aplicativos</button>
+            <button type="button" data-filter="jogos" aria-pressed="false"><svg aria-hidden="true"><use href="/assets/icones.svg#gamepad-2"/></svg>Jogos</button>
+            <button type="button" data-filter="web" aria-pressed="false"><svg aria-hidden="true"><use href="/assets/icones.svg#globe"/></svg>Plataformas web</button>
+            <button type="button" data-filter="pc" aria-pressed="false"><svg aria-hidden="true"><use href="/assets/icones.svg#monitor-cog"/></svg>Para PC</button>
           </div>
         </div>
-        <span class="visually-hidden" id="product-count" role="status">9 projetos</span>
+        <span class="visually-hidden" id="product-count" role="status">7 projetos</span>
         <div class="catalog-grid">
           <article class="spotlight quantum-player" data-category="apps" aria-labelledby="quantum-player">
             <div class="spotlight-copy">
@@ -463,22 +445,6 @@
               <p>Seis jogos de palavras em português, com desafios diários e conquistas.</p>
             </div>
           </article>
-          <article class="catalog-card govrp meio" data-category="web" aria-labelledby="govrp">
-            <div class="card-art"><div class="emblem" aria-hidden="true"><img loading="lazy" width="160" height="160" src="/assets/produtos/govrp-icon.webp" alt=""></div></div>
-            <div class="card-body">
-              <div class="app-label"><img class="app-icon" width="56" height="56" src="/assets/produtos/govrp-icon.webp" alt=""><span>Simulação política</span><span class="situacao">No ar</span></div>
-              <h3 id="govrp"><a href="/produtos/govrp/">GOVRP <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
-              <p>Partidos, eleições, mandatos e votações numa simulação da política brasileira.</p>
-            </div>
-          </article>
-          <article class="catalog-card hardware-diagnostics meio" data-category="web" aria-labelledby="hardware-diagnostics">
-            <div class="card-art"><img class="browser-shot" loading="lazy" width="1366" height="834" src="/assets/produtos/hardware-site.webp" alt=""></div>
-            <div class="card-body">
-              <div class="app-label"><img class="app-icon" width="56" height="56" src="/assets/produtos/hardware-diagnostics-icon.svg" alt=""><span>Diagnóstico de hardware</span><span class="situacao">No ar</span></div>
-              <h3 id="hardware-diagnostics"><a href="/produtos/hardware-diagnostics/">Hardware Diagnostics <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
-              <p>Teste teclado, touchpad, áudio e webcam pelo navegador e gere um relatório.</p>
-            </div>
-          </article>
           <article class="catalog-card autotec-plus meio" data-category="pc" aria-labelledby="autotec-plus">
             <div class="card-art"><div class="emblem" aria-hidden="true"><img loading="lazy" width="160" height="160" src="/assets/produtos/autotec-plus-icon.webp" alt=""></div></div>
             <div class="card-body">
@@ -496,10 +462,10 @@
           <div class="varal-caixa">
             <svg class="varal-fio" aria-hidden="true"><path class="apagado"/><path class="aceso a1"/><path class="aceso a2"/><path class="aceso a3"/><g class="conta"><circle r="16"/><circle r="8"/><circle r="4"/></g></svg>
             <ol class="varal">
-              <li class="placa"><div class="placa-corpo"><h3>Conversa</h3><p>Você explica como o negócio funciona hoje e o que quer resolver. Não precisa saber nada de tecnologia.</p></div></li>
-              <li class="placa"><div class="placa-corpo"><h3>Proposta</h3><p>Você recebe por escrito o que será feito, o prazo e o valor. Quando ajuda a decidir, vai junto uma demonstração para testar.</p></div></li>
-              <li class="placa"><div class="placa-corpo"><h3>Desenvolvimento</h3><p>As versões chegam no seu celular durante o caminho. Você usa, comenta e a gente ajusta.</p></div></li>
-              <li class="placa"><div class="placa-corpo"><h3>No ar</h3><p>O projeto é publicado na Play Store ou no seu domínio. Suporte e melhorias seguem como combinado na proposta.</p></div></li>
+              <li class="placa"><div class="placa-corpo"><h3><svg aria-hidden="true"><use href="/assets/icones.svg#messages-square"/></svg>Conversa</h3><p>Você explica como o negócio funciona hoje e o que quer resolver. Não precisa saber nada de tecnologia.</p></div></li>
+              <li class="placa"><div class="placa-corpo"><h3><svg aria-hidden="true"><use href="/assets/icones.svg#file-text"/></svg>Proposta</h3><p>Você recebe por escrito o que será feito, o prazo e o valor. Quando ajuda a decidir, vai junto uma demonstração para testar.</p></div></li>
+              <li class="placa"><div class="placa-corpo"><h3><svg aria-hidden="true"><use href="/assets/icones.svg#code-xml"/></svg>Desenvolvimento</h3><p>As versões chegam no seu celular durante o caminho. Você usa, comenta e a gente ajusta.</p></div></li>
+              <li class="placa"><div class="placa-corpo"><h3><svg aria-hidden="true"><use href="/assets/icones.svg#rocket"/></svg>No ar</h3><p>O projeto é publicado na Play Store ou no seu domínio. Suporte e melhorias seguem como combinado na proposta.</p></div></li>
             </ol>
           </div>
         </div>
@@ -511,26 +477,26 @@
             <h2 id="orcamento-title">Conte o que você precisa<span>.</span></h2>
             <p>Escreva do seu jeito, mesmo que a ideia ainda esteja no começo. Quanto mais você contar da rotina do negócio, mais certeira fica a proposta.</p>
             <ul class="ajuda-ideia">
-              <li>O que você faz hoje na mão e gostaria que fosse automático</li>
-              <li>Quem vai usar: clientes, equipe ou os dois</li>
-              <li>Se já tem marca, site, catálogo ou domínio</li>
+              <li><svg aria-hidden="true"><use href="/assets/icones.svg#hand"/></svg>O que você faz hoje na mão e gostaria que fosse automático</li>
+              <li><svg aria-hidden="true"><use href="/assets/icones.svg#users"/></svg>Quem vai usar: clientes, equipe ou os dois</li>
+              <li><svg aria-hidden="true"><use href="/assets/icones.svg#tag"/></svg>Se já tem marca, site, catálogo ou domínio</li>
             </ul>
             <p class="direto">Prefere escrever direto? <a href="mailto:suporte@rdtech.dev.br?subject=Pedido%20de%20or%C3%A7amento">suporte@rdtech.dev.br</a></p>
           </div>
           <form id="form-orcamento" class="form-orcamento" data-whatsapp="" data-email="suporte@rdtech.dev.br" action="mailto:suporte@rdtech.dev.br" method="post" enctype="text/plain">
             <fieldset>
-              <legend>Tipo de projeto</legend>
-              <div class="escolhas"><label><input type="checkbox" name="tipo" value="Aplicativo" data-chave="app"><span>Aplicativo</span></label><label><input type="checkbox" name="tipo" value="Site ou plataforma" data-chave="site"><span>Site ou plataforma</span></label><label><input type="checkbox" name="tipo" value="Sistema ou painel" data-chave="sistema"><span>Sistema ou painel</span></label><label><input type="checkbox" name="tipo" value="Atendimento no WhatsApp" data-chave="whatsapp"><span>Atendimento no WhatsApp</span></label><label><input type="checkbox" name="tipo" value="Jogo" data-chave="jogo"><span>Jogo</span></label><label><input type="checkbox" name="tipo" value="Programa para PC" data-chave="pc"><span>Programa para PC</span></label></div>
+              <legend><svg aria-hidden="true"><use href="/assets/icones.svg#boxes"/></svg>Tipo de projeto</legend>
+              <div class="escolhas"><label><input type="checkbox" name="tipo" value="Aplicativo" data-chave="app"><span><svg aria-hidden="true"><use href="/assets/icones.svg#smartphone"/></svg>Aplicativo</span></label><label><input type="checkbox" name="tipo" value="Site" data-chave="site"><span><svg aria-hidden="true"><use href="/assets/icones.svg#globe"/></svg>Site</span></label><label><input type="checkbox" name="tipo" value="Sistema ou painel" data-chave="sistema"><span><svg aria-hidden="true"><use href="/assets/icones.svg#layout-dashboard"/></svg>Sistema ou painel</span></label><label><input type="checkbox" name="tipo" value="Bot de WhatsApp" data-chave="whatsapp"><span><svg aria-hidden="true"><use href="/assets/icones.svg#bot"/></svg>Bot de WhatsApp</span></label><label><input type="checkbox" name="tipo" value="Jogo" data-chave="jogo"><span><svg aria-hidden="true"><use href="/assets/icones.svg#gamepad-2"/></svg>Jogo</span></label><label><input type="checkbox" name="tipo" value="Programa para PC" data-chave="pc"><span><svg aria-hidden="true"><use href="/assets/icones.svg#monitor-cog"/></svg>Programa para PC</span></label></div>
             </fieldset>
             <div class="dupla">
-              <div class="form-field"><label for="nome">Seu nome</label><input id="nome" name="nome" required maxlength="80" autocomplete="name"></div>
-              <div class="form-field"><label for="negocio">Nome ou ramo do negócio</label><input id="negocio" name="negocio" maxlength="100" autocomplete="organization"></div>
+              <div class="form-field"><label for="nome"><svg aria-hidden="true"><use href="/assets/icones.svg#user-round"/></svg>Seu nome</label><input id="nome" name="nome" required maxlength="80" autocomplete="name"></div>
+              <div class="form-field"><label for="negocio"><svg aria-hidden="true"><use href="/assets/icones.svg#store"/></svg>Nome ou ramo do negócio</label><input id="negocio" name="negocio" maxlength="100" autocomplete="organization"></div>
             </div>
-            <div class="form-field"><label for="retorno">WhatsApp ou e-mail para resposta</label><input id="retorno" name="retorno" required maxlength="120"></div>
-            <div class="form-field"><label for="ideia">O que você precisa</label><textarea id="ideia" name="ideia" required maxlength="1500" rows="5"></textarea></div>
+            <div class="form-field"><label for="retorno"><svg aria-hidden="true"><use href="/assets/icones.svg#message-circle"/></svg>WhatsApp ou e-mail para resposta</label><input id="retorno" name="retorno" required maxlength="120"></div>
+            <div class="form-field"><label for="ideia"><svg aria-hidden="true"><use href="/assets/icones.svg#pencil-line"/></svg>O que você precisa</label><textarea id="ideia" name="ideia" required maxlength="1500" rows="5"></textarea></div>
             <div class="form-acoes">
-              <button class="button button-primary" type="submit"><span>Enviar por e-mail</span> <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></button>
-              <button class="button button-secondary" type="button" data-copiar>Copiar o pedido</button>
+              <button class="button button-primary" type="submit"><svg aria-hidden="true"><use href="/assets/icones.svg#send"/></svg><span>Enviar por e-mail</span></button>
+              <button class="button button-secondary" type="button" data-copiar><svg aria-hidden="true"><use href="/assets/icones.svg#copy"/></svg><span>Copiar o pedido</span></button>
             </div>
             <div class="form-estado" role="status" hidden><p></p></div>
             <p class="form-nota">O site não guarda o que você escreve. A mensagem sai do seu próprio aplicativo. Veja a <a href="/privacidade/">política de privacidade</a>.</p>
@@ -542,13 +508,13 @@
         <div>
           <h2 id="organizacao-title">Sobre a RDTech<span>.</span></h2>
           <p>A RDTech é uma empresa brasileira de desenvolvimento de software. Além de criar apps, sites, sistemas e jogos para outros negócios, mantém os próprios produtos no ar, com atualizações e suporte.</p>
-          <a class="button button-secondary" href="/contato/">Falar com o suporte <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          <a class="button button-secondary" href="/contato/"><svg aria-hidden="true"><use href="/assets/icones.svg#headphones"/></svg>Falar com o suporte</a>
         </div>
         <dl class="info-list">
-          <div><dt>Nome</dt><dd>RDTech</dd></div>
-          <div><dt>Site oficial</dt><dd><a href="https://www.rdtech.dev.br/">www.rdtech.dev.br</a></dd></div>
-          <div><dt>Contato</dt><dd><a href="mailto:suporte@rdtech.dev.br">suporte@rdtech.dev.br</a></dd></div>
-          <div><dt>País de operação</dt><dd>Brasil</dd></div>
+          <div><dt><svg aria-hidden="true"><use href="/assets/icones.svg#building-2"/></svg>Nome</dt><dd>RDTech</dd></div>
+          <div><dt><svg aria-hidden="true"><use href="/assets/icones.svg#globe"/></svg>Site oficial</dt><dd><a href="https://www.rdtech.dev.br/">www.rdtech.dev.br</a></dd></div>
+          <div><dt><svg aria-hidden="true"><use href="/assets/icones.svg#mail"/></svg>Contato</dt><dd><a href="mailto:suporte@rdtech.dev.br">suporte@rdtech.dev.br</a></dd></div>
+          <div><dt><svg aria-hidden="true"><use href="/assets/icones.svg#map-pin"/></svg>País de operação</dt><dd>Brasil</dd></div>
         </dl>
       </section>
     </main>

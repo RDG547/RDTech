@@ -5,13 +5,16 @@ Site da RDTech em `www.rdtech.dev.br`: apresenta a empresa, mostra os projetos e
 ## Estrutura
 
 - `index.html`: página inicial, na ordem abertura, demonstrações, serviços, projetos, como funciona, orçamento e sobre.
-- `demos.js`: as quatro demonstrações (lanchonete, pizzaria, loja de roupas e estúdio) e o caminho do pedido até a mensagem e o painel. Preços, sabores e peças ficam no começo de cada cena.
-- `efeitos.js`: chip da abertura, onda de luz, fio do "como funciona", globo do Mandato, morro e mini jogo do LaFAC e o formulário.
+- `abertura.js`: o editor da abertura. Escreve o código de cada parte (app, site, bot e painel) e monta o resultado ao lado. O nome e a cor escolhidos pelo visitante valem também na demonstração.
+- `sistema.js`: a demonstração. O app do cliente e o painel do dono dividem o mesmo estado, na memória da página. Produtos, preços, textos e etapas de cada negócio ficam no começo do arquivo.
+- `cenas.js`: o que se move em canvas dentro da demonstração (lanche, pizza, arara, provador, cílios, chapa, forno, rua e cidade).
+- `efeitos.js`: chip e trilhas dos serviços, onda de luz, fio do "como funciona", globo do Mandato, morro e mini jogo do LaFAC e o formulário.
 - `inicio.css`: estilos só da página inicial.
 - As imagens das demonstrações ficam em `assets/demos/` e as dos jogos em `assets/jogos/`.
 - Cada projeto tem uma página em `produtos/<slug>/index.html`.
+- Os ícones ficam em `assets/icones.svg`, um símbolo por ícone, da biblioteca Lucide (licença ISC). Para usar: `<svg aria-hidden="true"><use href="/assets/icones.svg#smartphone"/></svg>`.
 - Os filtros e as ampliações de tela usam `catalogo.js`. O catálogo, as páginas e os links continuam acessíveis sem JavaScript.
-- Os ícones, as telas, os vídeos MP4 e as legendas em português dos outros projetos ficam em `assets/produtos/`. As licenças das fontes locais ficam em `assets/inter-OFL.txt` e `assets/manrope-OFL.txt`.
+- Os ícones, as telas, os vídeos MP4 e as legendas em português dos outros projetos ficam em `assets/produtos/`. As licenças das fontes locais ficam em `assets/inter-OFL.txt`, `assets/manrope-OFL.txt` e `assets/jetbrains-mono-OFL.txt`.
 - Ao incluir um projeto, atualize o cartão e o ItemList em `index.html`, crie a página e inclua o endereço canônico em `sitemap.xml`.
 
 ### Receber os orçamentos pelo WhatsApp
@@ -37,9 +40,9 @@ As demonstrações usam marcas e preços de exemplo. Não coloque nome, logo ou 
 
 ## Identidade visual e acessibilidade
 
-O arquivo `styles.css` define a navegação, o rodapé e as páginas institucionais. O arquivo `catalogo.css` define a abertura, os cartões e as páginas dos produtos. A abertura usa três camadas renderizadas na mesma projeção, de `assets/rd-camada-0.webp` a `assets/rd-camada-2.webp`.
+O arquivo `styles.css` define a navegação, o rodapé e as páginas institucionais. O arquivo `catalogo.css` define os cartões e as páginas dos produtos, e o `inicio.css` cuida só da página inicial. O chip dos serviços usa três camadas renderizadas na mesma projeção, de `assets/rd-camada-0.webp` a `assets/rd-camada-2.webp`.
 
-O controle da abertura pausa as animações contínuas. O site respeita `prefers-reduced-motion` e mantém os links disponíveis sem JavaScript. As galerias aceitam toque, setas do teclado e Esc.
+As animações param sozinhas quando saem da tela. O site respeita `prefers-reduced-motion` e mantém os links disponíveis sem JavaScript. As galerias aceitam toque, setas do teclado e Esc.
 
 ## Deploy na Vercel
 

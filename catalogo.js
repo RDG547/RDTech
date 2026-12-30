@@ -87,44 +87,6 @@
   if ("ResizeObserver" in window) new ResizeObserver(schedule).observe(document.body);
   updatePage();
 
-  // Somente a área visível consome tempo de animação.
-  const hero = one(".hero");
-  if (hero) {
-    hero.classList.add("animate");
-    const button = one(".motion-toggle", hero);
-    const assembly = one(".assembly", hero);
-    const art = one(".hero-art", hero);
-    const pointer = matchMedia("(hover: hover) and (pointer: fine)");
-    const reset = () => {
-      assembly.style.removeProperty("--sx");
-      assembly.style.removeProperty("--sy");
-    };
-    const motion = () => {
-      button.hidden = reduced.matches;
-      if (reduced.matches) reset();
-    };
-    reduced.addEventListener("change", motion);
-    motion();
-    button.addEventListener("click", () => {
-      const paused = hero.classList.toggle("paused");
-      button.title = paused ? "Reproduzir animação" : "Pausar animação";
-      button.setAttribute("aria-label", button.title);
-      reset();
-    });
-    if ("IntersectionObserver" in window) {
-      new IntersectionObserver(([entry]) => {
-        hero.classList.toggle("out-of-view", !entry.isIntersecting);
-      }).observe(hero);
-    }
-    art.addEventListener("pointermove", (event) => {
-      if (!pointer.matches || reduced.matches || hero.classList.contains("paused")) return;
-      const rect = art.getBoundingClientRect();
-      assembly.style.setProperty("--sx", (event.clientX - rect.left - rect.width / 2) * .045 + "px");
-      assembly.style.setProperty("--sy", (event.clientY - rect.top - rect.height / 2) * .032 + "px");
-    }, {passive: true});
-    art.addEventListener("pointerleave", reset);
-  }
-
   if ("IntersectionObserver" in window && !reduced.matches) {
     const observer = new IntersectionObserver(entries => {
       let count = 0;
