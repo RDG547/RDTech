@@ -106,6 +106,7 @@ t=mix(t,vec3(.26,.56,.64)*(.45+.75*day),pow(1.-z,3.2)*.62);
 float e=1.5/uR;o=vec4(mix(t,c,smoothstep(1.-e,1.+e,l)),1.);}`;
     const cria = (t, s) => { const q = gl.createShader(t); gl.shaderSource(q, s); gl.compileShader(q); return q; }, prog = gl.createProgram();
     gl.attachShader(prog, cria(gl.VERTEX_SHADER, vs)); gl.attachShader(prog, cria(gl.FRAGMENT_SHADER, fs)); gl.linkProgram(prog); if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) return;
+    tela.closest("section[hidden]")?.removeAttribute("hidden"); // só aparece onde o navegador consegue desenhar o globo
     gl.useProgram(prog); gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer()); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW); const lug = gl.getAttribLocation(prog, "a"); gl.enableVertexAttribArray(lug); gl.vertexAttribPointer(lug, 2, gl.FLOAT, false, 0, 0);
     const U = Object.fromEntries(["uT", "uC", "uG", "uR", "uS", "uM", "uL"].map(n => [n, gl.getUniformLocation(prog, n)])); gl.uniform1i(U.uM, 0); gl.uniform1i(U.uL, 1);
     let andou = 0, lon = -1.02, lat = -.12, vx = .1, vy = 0, preso = false, tempo = 0, pronto = false, pedindo = false, x0 = 0, y0 = 0, t0 = 0, R = 1, dpr = 1; const giro = .085;
