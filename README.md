@@ -13,13 +13,26 @@ Site da RDTech em `www.rdtech.dev.br`: apresenta a empresa, mostra os projetos e
 - As imagens das demonstrações ficam em `assets/demos/` e as dos jogos em `assets/jogos/`.
 - Cada projeto tem uma página em `produtos/<slug>/index.html`.
 - Os ícones ficam em `assets/icones.svg`, um símbolo por ícone, da biblioteca Lucide (licença ISC). Para usar: `<svg aria-hidden="true"><use href="/assets/icones.svg#smartphone"/></svg>`.
+- `projetos.js`: o palco dos projetos. O ícone aparece, abre como um aplicativo e o vídeo do projeto rodando entra no aparelho (celular, TV, tablet ou janela). No fim volta ao ícone e recomeça.
+- Os vídeos ficam em `assets/videos/`, em MP4 (H.264) sem som, com a tela parada em WebP de mesmo nome. A tela parada aparece sem JavaScript, com movimento reduzido ou economia de dados.
 - Os filtros e as ampliações de tela usam `catalogo.js`. O catálogo, as páginas e os links continuam acessíveis sem JavaScript.
-- Os ícones, as telas, os vídeos MP4 e as legendas em português dos outros projetos ficam em `assets/produtos/`. As licenças das fontes locais ficam em `assets/inter-OFL.txt`, `assets/manrope-OFL.txt` e `assets/jetbrains-mono-OFL.txt`.
+- Os ícones e as telas dos outros projetos ficam em `assets/produtos/`. As licenças das fontes locais ficam em `assets/inter-OFL.txt`, `assets/manrope-OFL.txt` e `assets/jetbrains-mono-OFL.txt`.
 - Ao incluir um projeto, atualize o cartão e o ItemList em `index.html`, crie a página e inclua o endereço canônico em `sitemap.xml`.
 
-### Receber os orçamentos pelo WhatsApp
+### Trocar ou incluir o vídeo de um projeto
 
-Em `index.html`, no formulário `form-orcamento`, preencha `data-whatsapp` com o número completo, só dígitos (exemplo: `5521999999999`). O botão passa a dizer "Enviar pelo WhatsApp". Vazio, o pedido sai pelo aplicativo de e-mail.
+1. Grave só o projeto rodando, de 10 a 15 segundos, sem som.
+2. Comprima: celular em 540x1168, tela deitada em 1280x720, até uns 700 KB (`ffmpeg -i entrada.mp4 -an -vf scale=540:1168 -c:v libx264 -crf 25 -pix_fmt yuv420p -movflags +faststart saida.mp4`).
+3. Salve em `assets/videos/nome.mp4` e a tela parada em `assets/videos/nome.webp`.
+4. No cartão, a classe escolhe o aparelho: `celular`, `tv`, `tablet`, `quadrado` ou `janela`. `data-video` aponta o vídeo e `data-video-celular`, opcional, a versão usada em telas estreitas.
+
+O vídeo do LaFAC mostra o mini jogo da página dele. Quando houver uma gravação do jogo completo, é só trocar `assets/videos/lafac.mp4` e o texto do cartão. No do AutoTEC Plus, a instalação está acelerada.
+
+### WhatsApp
+
+O número é `5521978794705`. No formulário `form-orcamento`, em `index.html`, ele fica em `data-whatsapp`, só dígitos. Também aparece no rodapé de todas as páginas, na página de contato, no bloco "Sobre" e nas mensagens do formulário em `efeitos.js`. Com `data-whatsapp` vazio, o pedido volta a sair pelo aplicativo de e-mail.
+
+`contato.html`, `privacidade.html` e `termos.html` são as versões que a Vercel entrega. Mantenha iguais aos `index.html` das pastas de mesmo nome.
 
 ### Marcas nas demonstrações
 
@@ -80,6 +93,6 @@ Depois que o domínio estiver verificado no Search Console:
 
 ## Ajustes antes de publicar
 
-- O único e-mail público configurado no site é `suporte@rdtech.dev.br`.
+- Os contatos públicos do site são o WhatsApp (21) 97879-4705 e `suporte@rdtech.dev.br`.
 - Se a conta de desenvolvedor do Google Play usa razão social, CNPJ ou endereço comercial específico, atualize o bloco "Informações institucionais" com os dados oficiais correspondentes.
 - Aplicativos publicados pela RDTech podem ter páginas próprias dentro de `produtos/` e documentos específicos no site público de cada app.

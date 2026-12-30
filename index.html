@@ -32,6 +32,7 @@
     <script src="/catalogo.js" defer></script>
     <script src="/abertura.js" defer></script>
     <script src="/efeitos.js" defer></script>
+    <script src="/projetos.js" defer></script>
     <script src="/cenas.js" defer></script>
     <script src="/sistema.js" defer></script>
     <!-- Search Console: prefira verificar rdtech.dev.br como propriedade de domínio via DNS TXT. Se usar tag HTML, cole a meta tag exata do Google aqui. -->
@@ -48,6 +49,13 @@
         "knowsAbout": ["Desenvolvimento de aplicativos", "Desenvolvimento de sites", "Sistemas de gestão", "Automação de atendimento", "Jogos digitais"],
         "areaServed": "BR",
         "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "contactType": "sales",
+            "telephone": "+55-21-97879-4705",
+            "areaServed": "BR",
+            "availableLanguage": ["pt-BR"]
+          },
           {
             "@type": "ContactPoint",
             "contactType": "customer support",
@@ -368,10 +376,6 @@
               <p class="exemplos"><a href="/produtos/autotec-plus/">AutoTEC Plus</a></p>
             </article>
           </div>
-          <div class="bases">
-            <section aria-labelledby="liga-title"><h3 id="liga-title">Liga com o que você já usa</h3><ul><li><svg aria-hidden="true"><use href="/assets/icones.svg#message-circle"/></svg>WhatsApp</li><li><svg aria-hidden="true"><use href="/assets/icones.svg#qr-code"/></svg>Pix</li><li><svg aria-hidden="true"><use href="/assets/icones.svg#credit-card"/></svg>Cartão</li><li><svg aria-hidden="true"><use href="/assets/icones.svg#map-pin"/></svg>Mapas</li><li><svg aria-hidden="true"><use href="/assets/icones.svg#printer"/></svg>Impressora</li><li><svg aria-hidden="true"><use href="/assets/icones.svg#mail"/></svg>E-mail</li><li><svg aria-hidden="true"><use href="/assets/icones.svg#play"/></svg>Play Store</li><li><svg aria-hidden="true"><use href="/assets/icones.svg#link"/></svg>Seu domínio</li></ul></section>
-            <section aria-labelledby="feito-title"><h3 id="feito-title">Feito com</h3><dl><div><svg aria-hidden="true"><use href="/assets/icones.svg#smartphone"/></svg><dt>Flutter e Kotlin</dt><dd>apps</dd></div><div><svg aria-hidden="true"><use href="/assets/icones.svg#globe"/></svg><dt>TypeScript e Go</dt><dd>sites, bots e servidores</dd></div><div><svg aria-hidden="true"><use href="/assets/icones.svg#gamepad-2"/></svg><dt>C# e Unity</dt><dd>jogos</dd></div><div><svg aria-hidden="true"><use href="/assets/icones.svg#zap"/></svg><dt>Python</dt><dd>automação</dd></div><div><svg aria-hidden="true"><use href="/assets/icones.svg#database"/></svg><dt>PostgreSQL</dt><dd>banco de dados</dd></div></dl></section>
-          </div>
         </div>
       </section>
 
@@ -399,58 +403,55 @@
               </div>
             </div>
             <div class="spotlight-art" aria-hidden="true">
-              <div class="devices" aria-hidden="true">
-                <img class="screen-tv" src="/assets/produtos/quantum-tv.webp" width="1280" height="720" alt="">
-                <img class="screen-phone" src="/assets/produtos/quantum-celular.webp" width="390" height="844" alt="">
-              </div>
+              <div class="estreia tv" data-video="/assets/videos/quantum.mp4" data-video-celular="/assets/videos/quantum-celular.mp4" aria-hidden="true"><div class="es-aparelho"><div class="es-corpo"><div class="es-tela"><picture><source media="(max-width: 650px)" srcset="/assets/videos/quantum-celular.webp"><img class="es-quadro" loading="lazy" width="1280" height="720" src="/assets/videos/quantum.webp" alt=""></picture></div></div></div><img class="es-icone" src="/assets/produtos/quantum-player-icon.webp" width="112" height="112" alt=""></div>
             </div>
           </article>
-          <article class="catalog-card mandato largo alto" data-category="jogos" aria-labelledby="mandato">
-            <div class="card-art"><img class="globo-foto" loading="lazy" width="1600" height="900" src="/assets/jogos/mandato-poster.webp" alt=""><canvas class="globo" data-cx=".5" data-cy=".62" data-raio=".56" aria-hidden="true"></canvas></div>
+          <article class="catalog-card mandato largo" data-category="jogos" aria-labelledby="mandato">
+            <div class="card-art"><div class="estreia tablet" data-video="/assets/videos/mandato.mp4" aria-hidden="true"><div class="es-aparelho"><div class="es-corpo"><div class="es-tela"><img class="es-quadro" loading="lazy" width="1280" height="720" src="/assets/videos/mandato.webp" alt=""></div></div></div><img class="es-icone" src="/assets/jogos/mandato-icone.webp" width="112" height="112" alt=""></div></div>
             <div class="card-body">
               <div class="app-label"><img class="app-icon" width="56" height="56" src="/assets/jogos/mandato-icone.webp" alt=""><span>Jogo de estratégia</span><span class="situacao">Em desenvolvimento</span></div>
               <h3 id="mandato"><a href="/produtos/mandato/">Mandato <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
               <p>Governe um país. Leis, economia, obras, diplomacia e guerra num mundo com 174 países para comandar.</p>
             </div>
           </article>
-          <article class="catalog-card lafac alto" data-category="jogos" aria-labelledby="lafac">
-            <div class="card-art"><svg class="morro" viewBox="-140 130 1304 800" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect x="-1400" y="-900" width="3800" height="2000" fill="#e1322f"/><g class="raios" fill="#fff" opacity=".07"><path d="M512 470L2892 781 2730 1386Z"/><path d="M512 470L2417 1929 1975 2373Z"/><path d="M512 470L1432 2686 827 2849Z"/><path d="M512 470L201 2850 -404 2688Z"/><path d="M512 470L-947 2375 -1391 1933Z"/><path d="M512 470L-1704 1390 -1867 785Z"/><path d="M512 470L-1868 159 -1706 -446Z"/><path d="M512 470L-1393 -989 -951 -1433Z"/><path d="M512 470L-408 -1746 197 -1909Z"/><path d="M512 470L823 -1910 1428 -1748Z"/><path d="M512 470L1971 -1435 2415 -993Z"/><path d="M512 470L2728 -450 2891 155Z"/></g><path d="M-1400 798H2400V1400H-1400Z" fill="#1b1116"/><path d="M-1400 880H2400" stroke="#ffc53d" stroke-width="14" stroke-dasharray="74 54"/><g class="mastro" style="--n:7"><path d="M512 372V196" stroke="#1b1116" stroke-width="26" stroke-linecap="round"/><path d="M512 204C560 172 596 236 668 200V300C596 336 560 272 512 304Z" fill="#ffc53d" stroke="#1b1116" stroke-width="13" stroke-linejoin="round"><animate attributeName="d" dur="2.1s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1" values="M512 204C560 172 596 236 668 200V300C596 336 560 272 512 304Z;M512 204C560 232 604 172 668 214V310C604 270 560 330 512 304Z;M512 204C560 172 596 236 668 200V300C596 336 560 272 512 304Z"/></path></g><g class="casa" style="--n:6"><rect x="436" y="398" width="152" height="150" fill="#fff1d6" stroke="#1b1116" stroke-width="13" stroke-linejoin="round"/><path d="M422 398h180v-26H422Z" fill="#b5452c" stroke="#1b1116" stroke-width="13" stroke-linejoin="round"/><rect x="464" y="438" width="40" height="44" rx="4" fill="#3a2730" stroke="#1b1116" stroke-width="10"/><rect x="524" y="438" width="40" height="44" rx="4" fill="#ffe9a3" stroke="#1b1116" stroke-width="10"/></g><g class="casa" style="--n:4"><rect x="334" y="520" width="170" height="140" fill="#27c2b0" stroke="#1b1116" stroke-width="13" stroke-linejoin="round"/><path d="M320 520h198v-26H320Z" fill="#fff1d6" stroke="#1b1116" stroke-width="13" stroke-linejoin="round"/><rect x="364" y="562" width="44" height="46" rx="4" fill="#ffe9a3" stroke="#1b1116" stroke-width="10"/><rect x="432" y="562" width="44" height="46" rx="4" fill="#3a2730" stroke="#1b1116" stroke-width="10"/></g><g class="casa" style="--n:5"><rect x="520" y="520" width="176" height="140" fill="#ffc53d" stroke="#1b1116" stroke-width="13" stroke-linejoin="round"/><path d="M506 520h204v-26H506Z" fill="#ff8a2b" stroke="#1b1116" stroke-width="13" stroke-linejoin="round"/><rect x="548" y="562" width="48" height="46" rx="4" fill="#3a2730" stroke="#1b1116" stroke-width="10"/><rect x="624" y="562" width="44" height="46" rx="4" fill="#ffe9a3" stroke="#1b1116" stroke-width="10"/></g><g class="casa" style="--n:1"><rect x="236" y="648" width="186" height="150" fill="#ff8a2b" stroke="#1b1116" stroke-width="13" stroke-linejoin="round"/><path d="M222 648h214v-26H222Z" fill="#ffc53d" stroke="#1b1116" stroke-width="13" stroke-linejoin="round"/><rect x="264" y="690" width="48" height="48" rx="4" fill="#3a2730" stroke="#1b1116" stroke-width="10"/><path d="M348 798v-84h46v84" fill="#1b1116"/></g><g class="casa" style="--n:2"><rect x="430" y="648" width="170" height="150" fill="#ff6f91" stroke="#1b1116" stroke-width="13" stroke-linejoin="round"/><path d="M416 648h198v-26H416Z" fill="#b5452c" stroke="#1b1116" stroke-width="13" stroke-linejoin="round"/><rect x="530" y="690" width="44" height="48" rx="4" fill="#ffe9a3" stroke="#1b1116" stroke-width="10"/><path d="M456 798v-88h48v88" fill="#1b1116"/></g><g class="casa" style="--n:3"><rect x="608" y="648" width="182" height="150" fill="#3f7bf0" stroke="#1b1116" stroke-width="13" stroke-linejoin="round"/><path d="M594 648h210v-26H594Z" fill="#fff1d6" stroke="#1b1116" stroke-width="13" stroke-linejoin="round"/><rect x="634" y="690" width="48" height="48" rx="4" fill="#ffe9a3" stroke="#1b1116" stroke-width="10"/><path d="M716 798v-84h46v84" fill="#1b1116"/></g></svg></div>
+          <article class="catalog-card lafac" data-category="jogos" aria-labelledby="lafac">
+            <div class="card-art"><div class="estreia quadrado" data-video="/assets/videos/lafac.mp4" aria-hidden="true"><div class="es-aparelho"><div class="es-corpo"><div class="es-tela"><img class="es-quadro" loading="lazy" width="720" height="840" src="/assets/videos/lafac.webp" alt=""></div></div></div><img class="es-icone" src="/assets/jogos/lafac-icone.svg" width="112" height="112" alt=""></div></div>
             <div class="card-body">
               <div class="app-label"><img class="app-icon" width="56" height="56" src="/assets/jogos/lafac-icone.svg" alt=""><span>Estratégia e tycoon</span><span class="situacao">Em desenvolvimento</span></div>
               <h3 id="lafac"><a href="/produtos/lafac/">LaFAC <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
-              <p>Dispute território em tempo real no mapa do Brasil, com ruas de verdade.</p>
+              <p>Dispute território em tempo real no mapa do Brasil. No vídeo, o mini jogo que você pode jogar na página.</p>
             </div>
           </article>
-          <article class="catalog-card carro-das-delicias alto" data-category="apps" aria-labelledby="carro-das-delicias">
-            <div class="card-art"><img class="bakery" loading="lazy" src="/assets/produtos/carro-card.webp" alt=""></div>
+          <article class="catalog-card carro-das-delicias" data-category="apps" aria-labelledby="carro-das-delicias">
+            <div class="card-art"><div class="estreia celular" data-video="/assets/videos/carro.mp4" aria-hidden="true"><div class="es-aparelho"><div class="es-corpo"><div class="es-tela"><img class="es-quadro" loading="lazy" width="540" height="1168" src="/assets/videos/carro.webp" alt=""></div></div></div><img class="es-icone" src="/assets/produtos/carro-das-delicias-icon.webp" width="112" height="112" alt=""></div></div>
             <div class="card-body">
               <div class="app-label"><img class="app-icon" width="56" height="56" src="/assets/produtos/carro-das-delicias-icon.webp" alt=""><span>Pedidos e entregas</span><span class="situacao">Na Play Store</span></div>
               <h3 id="carro-das-delicias"><a href="/produtos/carro-das-delicias/">Carro das Delícias <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
               <p>Cardápio, pedido e a Kombi no mapa, em tempo real.</p>
             </div>
           </article>
-          <article class="catalog-card mundo-da-informatica largo alto" data-category="web" aria-labelledby="mundo-da-informatica">
-            <div class="card-art"><img class="browser-shot" loading="lazy" width="1366" height="834" src="/assets/produtos/mundo-site.webp" alt=""></div>
+          <article class="catalog-card mundo-da-informatica largo" data-category="web" aria-labelledby="mundo-da-informatica">
+            <div class="card-art"><div class="estreia janela" data-video="/assets/videos/mundo.mp4" data-video-celular="/assets/videos/mundo-celular.mp4" aria-hidden="true"><div class="es-aparelho"><div class="es-corpo"><div class="es-barra"><i></i><i></i><i></i><span>mundodainformatica.com</span></div><div class="es-tela"><picture><source media="(max-width: 650px)" srcset="/assets/videos/mundo-celular.webp"><img class="es-quadro" loading="lazy" width="1280" height="720" src="/assets/videos/mundo.webp" alt=""></picture></div></div></div><img class="es-icone" src="/assets/produtos/mundo-da-informatica-icon.webp" width="112" height="112" alt=""></div></div>
             <div class="card-body">
               <div class="app-label"><img class="app-icon" width="56" height="56" src="/assets/produtos/mundo-da-informatica-icon.webp" alt=""><span>Plataforma para técnicos</span><span class="situacao">No ar</span></div>
               <h3 id="mundo-da-informatica"><a href="/produtos/mundo-da-informatica/">Mundo da Informática <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
               <p>Acervo de BIOS, EC, BoardView e esquemas elétricos, com busca por modelo ou código da placa, contas e planos.</p>
             </div>
           </article>
-          <article class="catalog-card verso meio" data-category="jogos" aria-labelledby="verso">
-            <div class="card-art"><div class="phones" aria-hidden="true"><img loading="lazy" src="/assets/produtos/verso-2.webp" alt=""><img loading="lazy" src="/assets/produtos/verso-1.webp" alt=""><img loading="lazy" src="/assets/produtos/verso-3.webp" alt=""></div></div>
-            <div class="card-body">
-              <div class="app-label"><img class="app-icon" width="56" height="56" src="/assets/produtos/verso-icon.webp" alt=""><span>Jogo de palavras</span><span class="situacao">Na Play Store</span></div>
-              <h3 id="verso"><a href="/produtos/verso/">Verso <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
-              <p>Seis jogos de palavras em português, com desafios diários e conquistas.</p>
-            </div>
-          </article>
-          <article class="catalog-card autotec-plus meio" data-category="pc" aria-labelledby="autotec-plus">
-            <div class="card-art"><div class="emblem" aria-hidden="true"><img loading="lazy" width="160" height="160" src="/assets/produtos/autotec-plus-icon.webp" alt=""></div></div>
+          <article class="catalog-card autotec-plus largo" data-category="pc" aria-labelledby="autotec-plus">
+            <div class="card-art"><div class="estreia janela" data-video="/assets/videos/autotec.mp4" aria-hidden="true"><div class="es-aparelho"><div class="es-corpo"><div class="es-barra"><i></i><i></i><i></i><span>AutoTEC Plus</span></div><div class="es-tela"><img class="es-quadro" loading="lazy" width="1280" height="720" src="/assets/videos/autotec.webp" alt=""></div></div></div><img class="es-icone" src="/assets/produtos/autotec-plus-icon.webp" width="112" height="112" alt=""></div></div>
             <div class="card-body">
               <div class="app-label"><img class="app-icon" width="56" height="56" src="/assets/produtos/autotec-plus-icon.webp" alt=""><span>Automação para PC</span><span class="situacao">Para baixar</span></div>
               <h3 id="autotec-plus"><a href="/produtos/autotec-plus/">AutoTEC Plus <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
               <p>Instala os programas e atualiza tudo sozinho depois de formatar o computador.</p>
+            </div>
+          </article>
+          <article class="catalog-card verso" data-category="jogos" aria-labelledby="verso">
+            <div class="card-art"><div class="estreia celular" data-video="/assets/videos/verso.mp4" aria-hidden="true"><div class="es-aparelho"><div class="es-corpo"><div class="es-tela"><img class="es-quadro" loading="lazy" width="540" height="1168" src="/assets/videos/verso.webp" alt=""></div></div></div><img class="es-icone" src="/assets/produtos/verso-icon.webp" width="112" height="112" alt=""></div></div>
+            <div class="card-body">
+              <div class="app-label"><img class="app-icon" width="56" height="56" src="/assets/produtos/verso-icon.webp" alt=""><span>Jogo de palavras</span><span class="situacao">Na Play Store</span></div>
+              <h3 id="verso"><a href="/produtos/verso/">Verso <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+              <p>Seis jogos de palavras em português, com desafios diários e conquistas.</p>
             </div>
           </article>
         </div>
@@ -481,9 +482,9 @@
               <li><svg aria-hidden="true"><use href="/assets/icones.svg#users"/></svg>Quem vai usar: clientes, equipe ou os dois</li>
               <li><svg aria-hidden="true"><use href="/assets/icones.svg#tag"/></svg>Se já tem marca, site, catálogo ou domínio</li>
             </ul>
-            <p class="direto">Prefere escrever direto? <a href="mailto:suporte@rdtech.dev.br?subject=Pedido%20de%20or%C3%A7amento">suporte@rdtech.dev.br</a></p>
+            <p class="direto">Prefere escrever direto? Chame no WhatsApp <a href="https://wa.me/5521978794705">(21) 97879-4705</a> ou mande um e-mail para <a href="mailto:suporte@rdtech.dev.br?subject=Pedido%20de%20or%C3%A7amento">suporte@rdtech.dev.br</a></p>
           </div>
-          <form id="form-orcamento" class="form-orcamento" data-whatsapp="" data-email="suporte@rdtech.dev.br" action="mailto:suporte@rdtech.dev.br" method="post" enctype="text/plain">
+          <form id="form-orcamento" class="form-orcamento" data-whatsapp="5521978794705" data-email="suporte@rdtech.dev.br" action="https://wa.me/5521978794705" method="get" target="_blank">
             <fieldset>
               <legend><svg aria-hidden="true"><use href="/assets/icones.svg#boxes"/></svg>Tipo de projeto</legend>
               <div class="escolhas"><label><input type="checkbox" name="tipo" value="Aplicativo" data-chave="app"><span><svg aria-hidden="true"><use href="/assets/icones.svg#smartphone"/></svg>Aplicativo</span></label><label><input type="checkbox" name="tipo" value="Site" data-chave="site"><span><svg aria-hidden="true"><use href="/assets/icones.svg#globe"/></svg>Site</span></label><label><input type="checkbox" name="tipo" value="Sistema ou painel" data-chave="sistema"><span><svg aria-hidden="true"><use href="/assets/icones.svg#layout-dashboard"/></svg>Sistema ou painel</span></label><label><input type="checkbox" name="tipo" value="Bot de WhatsApp" data-chave="whatsapp"><span><svg aria-hidden="true"><use href="/assets/icones.svg#bot"/></svg>Bot de WhatsApp</span></label><label><input type="checkbox" name="tipo" value="Jogo" data-chave="jogo"><span><svg aria-hidden="true"><use href="/assets/icones.svg#gamepad-2"/></svg>Jogo</span></label><label><input type="checkbox" name="tipo" value="Programa para PC" data-chave="pc"><span><svg aria-hidden="true"><use href="/assets/icones.svg#monitor-cog"/></svg>Programa para PC</span></label></div>
@@ -492,10 +493,10 @@
               <div class="form-field"><label for="nome"><svg aria-hidden="true"><use href="/assets/icones.svg#user-round"/></svg>Seu nome</label><input id="nome" name="nome" required maxlength="80" autocomplete="name"></div>
               <div class="form-field"><label for="negocio"><svg aria-hidden="true"><use href="/assets/icones.svg#store"/></svg>Nome ou ramo do negócio</label><input id="negocio" name="negocio" maxlength="100" autocomplete="organization"></div>
             </div>
-            <div class="form-field"><label for="retorno"><svg aria-hidden="true"><use href="/assets/icones.svg#message-circle"/></svg>WhatsApp ou e-mail para resposta</label><input id="retorno" name="retorno" required maxlength="120"></div>
+            <div class="form-field"><label for="retorno"><svg aria-hidden="true"><use href="/assets/icones.svg#mail"/></svg>E-mail, se preferir a resposta por ele</label><input id="retorno" name="retorno" type="email" maxlength="120" autocomplete="email"></div>
             <div class="form-field"><label for="ideia"><svg aria-hidden="true"><use href="/assets/icones.svg#pencil-line"/></svg>O que você precisa</label><textarea id="ideia" name="ideia" required maxlength="1500" rows="5"></textarea></div>
             <div class="form-acoes">
-              <button class="button button-primary" type="submit"><svg aria-hidden="true"><use href="/assets/icones.svg#send"/></svg><span>Enviar por e-mail</span></button>
+              <button class="button button-primary" type="submit"><svg aria-hidden="true"><use href="/assets/icones.svg#send"/></svg><span>Enviar pelo WhatsApp</span></button>
               <button class="button button-secondary" type="button" data-copiar><svg aria-hidden="true"><use href="/assets/icones.svg#copy"/></svg><span>Copiar o pedido</span></button>
             </div>
             <div class="form-estado" role="status" hidden><p></p></div>
@@ -513,7 +514,8 @@
         <dl class="info-list">
           <div><dt><svg aria-hidden="true"><use href="/assets/icones.svg#building-2"/></svg>Nome</dt><dd>RDTech</dd></div>
           <div><dt><svg aria-hidden="true"><use href="/assets/icones.svg#globe"/></svg>Site oficial</dt><dd><a href="https://www.rdtech.dev.br/">www.rdtech.dev.br</a></dd></div>
-          <div><dt><svg aria-hidden="true"><use href="/assets/icones.svg#mail"/></svg>Contato</dt><dd><a href="mailto:suporte@rdtech.dev.br">suporte@rdtech.dev.br</a></dd></div>
+          <div><dt><svg aria-hidden="true"><use href="/assets/icones.svg#message-circle"/></svg>WhatsApp</dt><dd><a href="https://wa.me/5521978794705">(21) 97879-4705</a></dd></div>
+          <div><dt><svg aria-hidden="true"><use href="/assets/icones.svg#mail"/></svg>E-mail</dt><dd><a href="mailto:suporte@rdtech.dev.br">suporte@rdtech.dev.br</a></dd></div>
           <div><dt><svg aria-hidden="true"><use href="/assets/icones.svg#map-pin"/></svg>País de operação</dt><dd>Brasil</dd></div>
         </dl>
       </section>
@@ -538,7 +540,8 @@
             <a href="/contato/">Contato <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
           </nav>
           <div class="footer-help">
-            <span>Suporte</span>
+            <span>Contato</span>
+            <a href="https://wa.me/5521978794705">WhatsApp (21) 97879-4705 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
             <a href="mailto:suporte@rdtech.dev.br">suporte@rdtech.dev.br <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
           </div>
         </div>

@@ -61,18 +61,16 @@
 }
 
 .catalog-grid {
+  container-type: inline-size;
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-auto-flow: dense;
   gap: clamp(1rem, 1.8vw, 1.6rem);
 }
 .catalog-card { grid-column: span 2; }
 .catalog-card.largo { grid-column: span 4; }
-.catalog-card.meio { grid-column: span 3; }
-.catalog-card.alto .card-art { aspect-ratio: auto; height: clamp(230px, 23.5vw, 300px); }
-.catalog-card.meio .card-art { aspect-ratio: 2.25; }
-.catalog-grid[data-n="2"] .catalog-card, .catalog-grid[data-n="4"] .catalog-card { grid-column: span 3; }
-.catalog-grid[data-n="3"] .catalog-card { grid-column: span 2; }
-.catalog-grid[data-n] .catalog-card .card-art { aspect-ratio: auto; height: clamp(200px, 21vw, 270px); }
+.catalog-grid[data-n="1"] .catalog-card, .catalog-grid[data-n="3"] .largo { grid-column: 1 / -1; }
+.catalog-grid[data-n="3"] .catalog-card:not(.largo) { grid-column: span 3; }
 .situacao {
   margin-left: auto;
   padding: .3rem .6rem;
@@ -153,9 +151,6 @@
 }
 .spotlight-copy .button-secondary { position: relative; }
 .spotlight-art { pointer-events: none; }
-.spotlight:is(:hover, :focus-within) .screen-phone { translate: 2% -4%; rotate: 2deg; }
-.spotlight:is(:hover, :focus-within) .screen-tv { translate: -1% -1%; rotate: -1deg; }
-.screen-tv, .screen-phone { transition: translate .7s var(--ease), rotate .7s var(--ease); }
 .spotlight .app-icon { box-shadow: 0 10px 22px #1104354d; }
 .spotlight h3 { letter-spacing: -.045em; }
 .spotlight .button { letter-spacing: -.025em; }
@@ -209,45 +204,7 @@
   outline-color: #bfaaff;
 }
 
-.spotlight-art {
-  display: block;
-  padding: 0 6% 0 2%;
-}
-
-.devices {
-  position: relative;
-  width: 100%;
-  aspect-ratio: 1.68;
-}
-
-.screen-tv,
-.screen-phone,
-.phones img {
-  display: block;
-  position: absolute;
-  height: auto;
-  background: #0a0a14;
-  border: solid #12121a;
-  box-shadow: 0 0 0 1px #ffffff47, 0 1.2rem 2rem #07001966;
-}
-
-.screen-tv {
-  top: 4%;
-  right: 2.75%;
-  width: 92%;
-  border-width: .42rem;
-  border-radius: .75rem;
-  transform: perspective(900px) rotateY(-7deg) rotateZ(2.5deg);
-}
-
-.screen-phone {
-  width: 22%;
-  bottom: 1%;
-  left: 1%;
-  transform: rotate(-6deg);
-  border-width: .3rem;
-  border-radius: 15% / 7.5%;
-}
+.spotlight-art { height: 36cqw; padding-right: 1rem; }
 
 /* Cartões e imagens dos produtos */
 .catalog-card {
@@ -264,15 +221,14 @@
   box-shadow: 0 14px 34px #102d2815;
 }
 
-.card-art,
-.intro-art {
+.card-art {
   position: relative;
   overflow: hidden;
   display: grid;
   place-items: center;
   background: var(--art);
   isolation: isolate;
-  aspect-ratio: 1.85;
+  height: 39cqw;
 }
 
 .card-body {
@@ -311,37 +267,81 @@
   color: var(--teal);
 }
 
-.card-art > *, .card-art .phones img, .card-art .emblem img, .catalog-card h3 svg {
-  transition: transform .65s var(--ease), scale .65s var(--ease), translate .65s var(--ease);
-}
+.catalog-card h3 svg { transition: transform .65s var(--ease); }
 .catalog-card:is(:hover,:focus-within) h3 svg { transform: translate(2px,-2px); }
-.catalog-card:is(:hover,:focus-within) .bakery { scale: 1.055; }
-.catalog-card:is(:hover,:focus-within) .phones img:first-child { translate: -7% -2%; }
-.catalog-card:is(:hover,:focus-within) .phones img:nth-child(2) { translate: 0 -5%; }
-.catalog-card:is(:hover,:focus-within) .phones img:last-child { translate: 7% -2%; }
-.catalog-card:is(:hover,:focus-within) .browser-shot { translate: 0 -5%; }
-.catalog-card:is(:hover,:focus-within) .emblem { scale: 1.075; }
-.catalog-card.autotec-plus:is(:hover,:focus-within) .emblem img { transform: rotate(9deg); }
 .card-body p {
   color: var(--muted);
   margin: 0;
   font-size: .96rem;
 }
 
-.carro-das-delicias { --art: #e8b96c; }
-.verso { --art: radial-gradient(ellipse at 52% 10%, #9a84ef, #493792 75%); }
-.mundo-da-informatica { --art: linear-gradient(125deg, #98ceff, #c4b6ff); }
-.mandato { --art: #071318; }
-.lafac { --art: #e1322f; }
-.autotec-plus { --art: radial-gradient(ellipse at 40% 35%, #fff7d5, #f9d16f); }
+/* --art: fundo do palco. --abre: cor da tela de abertura, a mesma do ícone. --ic: quanto o desenho ocupa do ícone. */
+.quantum-player { --art: radial-gradient(ellipse at 60% 30%, #7d58ea, #2a1660 72%); --abre: #150d33; --ic: .82; }
+.carro-das-delicias { --art: radial-gradient(ellipse at 50% 20%, #ffd88f, #e9a63f 85%); --abre: #fff; }
+.verso { --art: radial-gradient(ellipse at 52% 10%, #9a84ef, #493792 75%); --abre: #171435; }
+.mundo-da-informatica { --art: linear-gradient(125deg, #98ceff, #c4b6ff); --abre: #020314; }
+.mandato { --art: radial-gradient(ellipse at 50% 110%, #1d5a63, #0a1f27 70%); --abre: #071318; }
+.lafac { --art: #e1322f; --abre: #e1322f; }
+.autotec-plus { --art: radial-gradient(ellipse at 40% 35%, #fff2bd, #f5c04c); --abre: #1e2139; --ic: .7; }
+
+/* Palco: o ícone abre como um aplicativo e o vídeo do projeto roda dentro do aparelho */
+.estreia {
+  --i: clamp(5.6rem, 9vw, 7.6rem);
+  --canto: 1rem;
+  --abrir: .62s cubic-bezier(.32, .72, 0, 1);
+  container-type: size;
+  position: relative;
+  display: grid;
+  grid-template: 100% / 100%;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+}
+.es-aparelho { position: relative; width: min(92%, (100cqh - var(--folga, 1.9rem)) * var(--r)); aspect-ratio: var(--r); border-radius: var(--canto); box-shadow: 0 0 0 1px #ffffff30, 0 1.3rem 2.6rem -.6rem #04101399; }
+.es-corpo { position: relative; display: flex; flex-direction: column; height: 100%; padding: .4rem; overflow: hidden; border-radius: inherit; background: #0c1114; }
+.es-tela { position: relative; flex: 1; min-height: 0; overflow: hidden; border-radius: calc(var(--canto) - .32rem); background: #0c1114; }
+.es-tela > :is(img, video) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.es-tela picture { display: contents; }
+.es-tela picture img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.estreia.tv { --r: 1.75; --folga: 3.4rem; }
+.estreia.tv .es-aparelho { margin-bottom: 1.4rem; }
+.estreia.tv .es-aparelho::before { content: ""; position: absolute; left: 50%; bottom: -1.15rem; width: 34%; height: 1.15rem; translate: -50% 0; background: linear-gradient(#0c1114, #2a2f3c); clip-path: polygon(30% 0, 70% 0, 74% 78%, 100% 78%, 100% 100%, 0 100%, 0 78%, 26% 78%); }
+.estreia.tablet { --canto: 1.35rem; --r: 1.755; }
+.estreia.tablet .es-corpo { padding: .6rem; }
+.estreia.quadrado .es-aparelho { width: auto; height: calc(100% - 2.6rem); max-width: 88%; aspect-ratio: .865; }
+.estreia.celular { --canto: 1.9rem; }
+.estreia.celular .es-aparelho { width: auto; height: calc(100% - 2.4rem); aspect-ratio: .4685; }
+.estreia.janela { --canto: .8rem; --r: 1.66; }
+.estreia.janela .es-corpo { padding: 0; }
+.estreia.janela .es-tela { border-radius: 0; }
+.es-barra { display: flex; align-items: center; gap: .38rem; height: 1.9rem; flex: none; padding: 0 .8rem; color: #c8d4d6; font-size: .74rem; line-height: 1; letter-spacing: 0; background: #1a2327; }
+.es-barra i { width: .56rem; height: .56rem; border-radius: 50%; background: #42525a; }
+.es-barra span { overflow: hidden; margin: 0 auto; padding: .28rem 1.1rem; border-radius: .45rem; white-space: nowrap; text-overflow: ellipsis; background: #0c1417; translate: -1rem 0; }
+.es-icone { display: none; pointer-events: none; }
+
+.estreia.es-viva .es-icone { position: absolute; inset: 0; z-index: 3; display: block; margin: auto; width: calc(var(--i) * var(--ic, 1)); height: calc(var(--i) * var(--ic, 1)); object-fit: contain; border-radius: 24%; transition: opacity .3s .12s, scale .5s var(--ease); }
+.estreia.es-viva .es-quadro, .estreia.es-viva picture { display: none; }
+.estreia.es-viva .es-aparelho { box-shadow: 0 0 0 1px #ffffff00, 0 1.3rem 2.6rem -.6rem #04101300; transition: box-shadow .3s, scale .3s var(--ease); }
+.estreia.es-viva .es-aparelho::before { opacity: 0; transition: opacity .2s; }
+.estreia.es-viva .es-corpo { clip-path: inset(calc(50% - var(--i) / 2) calc(50% - var(--i) / 2) round calc(var(--i) * .24)); transition: clip-path var(--abrir); }
+.estreia.es-viva .es-corpo::after { content: ""; pointer-events: none; position: absolute; z-index: 2; inset: 0; background: var(--abre); transition: opacity .32s; }
+.estreia.es-viva::after { content: ""; pointer-events: none; position: absolute; inset: 0; z-index: 4; margin: auto; width: var(--i); height: var(--i); border: 3px solid #fff; border-radius: 24%; opacity: 0; }
+.estreia.es-toque :is(.es-aparelho, .es-icone) { scale: .88; }
+.estreia.es-toque::after { animation: toque-anel .5s ease-out; }
+@keyframes toque-anel { from { opacity: .8; scale: .8; } to { opacity: 0; scale: 1.45; } }
+.estreia.es-aberta .es-corpo { clip-path: inset(0 round var(--canto)); }
+.estreia.es-aberta .es-aparelho { box-shadow: 0 0 0 1px #ffffff30, 0 1.3rem 2.6rem -.6rem #04101399; transition: box-shadow .4s .3s, scale .3s var(--ease); }
+.estreia.es-aberta .es-aparelho::before { opacity: 1; transition: opacity .3s .45s; }
+.estreia.es-rodando .es-corpo::after { opacity: 0; }
+.estreia.es-rodando .es-icone { opacity: 0; scale: 1.3; transition: opacity .22s, scale .5s var(--ease); }
 
 /* Globo do Mandato e morro do LaFAC */
-.globo-foto, .globo, .morro { position: absolute; inset: 0; width: 100%; height: 100%; }
-.globo-foto { object-fit: cover; object-position: 80% 50%; }
+.globo, .morro { position: absolute; inset: 0; width: 100%; height: 100%; }
 .globo { z-index: 2; opacity: 0; cursor: grab; touch-action: pan-y; transition: opacity .6s; }
 .globo.pronto { opacity: 1; }
 .globo:active { cursor: grabbing; }
-.card-art > .morro { transition: none; }
 .morro .casa { z-index: 2; cursor: pointer; }
 .morro { z-index: 2; stroke-width: 0; }
 :is(.catalog, .detail) .morro { width: 100%; height: 100%; stroke: none; fill: none; stroke-linecap: butt; }
@@ -351,94 +351,8 @@
   @keyframes empilha { from { opacity: 0; transform: translateY(-260px); } 40% { opacity: 1; } }
 }
 
-.bakery {
-  position: absolute;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center 75%;
-}
-
-.phones {
-  width: 84%;
-  height: 100%;
-  position: absolute;
-  top: 15%;
-}
-
-.phones img {
-  width: 40%;
-  border-width: .2rem;
-  border-radius: 11% / 6%;
-}
-
-.phones img:first-child { left: 0; top: 15%; transform: rotate(-10deg); }
-.phones img:last-child { right: 0; top: 15%; transform: rotate(10deg); }
-.phones img:nth-child(2) { left: 30%; z-index: 1; }
-
-.browser-shot {
-  position: absolute;
-  width: 87%;
-  height: auto;
-  top: 15%;
-  border-radius: .55rem;
-  box-shadow: 0 .5rem 2rem #26033e3d;
-}
-
-.emblem {
-  position: absolute;
-  height: 72%;
-  aspect-ratio: 1;
-  display: grid;
-  place-items: center;
-}
-
-.emblem::before,
-.emblem::after {
-  content: "";
-  z-index: -1;
-  position: absolute;
-  inset: -24%;
-  border: 1px solid #ffffff50;
-  border-radius: 50%;
-  box-shadow: 0 0 0 28px #ffffff0c, 0 0 0 68px #ffffff0d;
-}
-
-.emblem::after {
-  inset: -7%;
-}
-
-.emblem img {
-  width: 100%;
-  height: auto;
-  filter: drop-shadow(0 1rem 1.25rem #020f3533);
-}
-
 .mundo-da-informatica .app-icon {
   border-radius: 50%;
-}
-
-.autotec-plus .emblem {
-  height: 61%;
-}
-
-@media (min-width: 761px) {
-  .catalog-grid.single .catalog-card.catalog-card {
-    grid-column: 1 / -1;
-    display: grid;
-    grid-template-columns: 40% 1fr;
-    align-items: center;
-  }
-
-  .catalog-grid.single .catalog-card .card-art {
-    aspect-ratio: auto;
-    height: 100%;
-    min-height: 14rem;
-  }
-
-  .catalog-grid.single .card-body {
-    padding: 2rem;
-  }
 }
 
 /* Página de cada produto */
@@ -447,6 +361,12 @@
   background: linear-gradient(to bottom, transparent 0%, var(--paper) 100%) 0 0 / 100% 44rem no-repeat,
     radial-gradient(ellipse at 90% 25%, var(--wash), transparent 67%) 0 0 / 100% 44rem no-repeat;
 }
+.product-visual > .estreia { display: grid; height: auto; aspect-ratio: 1.5; background: var(--art); box-shadow: none; }
+.product-visual > .estreia.celular { aspect-ratio: auto; height: clamp(30rem, 47vw, 37rem); }
+.product-visual > .estreia.aberta-uma { container-type: normal; aspect-ratio: auto; pointer-events: auto; background: none; border-radius: 0; overflow: visible; }
+.estreia.aberta-uma .es-aparelho { width: 100%; aspect-ratio: auto; border-radius: 1.32rem; }
+.estreia.aberta-uma .es-corpo, .estreia.aberta-uma .es-tela { display: block; padding: 0; border-radius: 1.32rem; }
+.estreia.aberta-uma { --canto: 1.32rem; }
 .detail.quantum-player, .detail.verso { --wash: #e5defb; }
 .detail.carro-das-delicias, .detail.autotec-plus { --wash: #ffecd0; }
 .detail.mundo-da-informatica { --wash: #daebff; }
@@ -515,25 +435,6 @@
   height: auto;
   border-radius: 1.32rem;
   box-shadow: 0 1.6rem 3.5rem -1.4rem #13253554;
-}
-
-.presentation {
-  background: #110e21;
-  aspect-ratio: 16 / 9;
-}
-
-.product-visual .intro-art {
-  display: grid;
-  aspect-ratio: 1.53;
-}
-
-.verso .intro-art {
-  aspect-ratio: 1.49;
-}
-
-.verso .intro-art .phones {
-  width: 80%;
-  top: 8%;
 }
 
 .site-preview {
@@ -761,8 +662,10 @@ body:has(#viewer[open]) {
 
 /* Layout em telas menores */
 @media (max-width: 1020px) {
-  .catalog-card:nth-child(n), .catalog-grid[data-n] .catalog-card:nth-child(n) { grid-column: span 3; }
-  .catalog-card.mandato:nth-child(n), .catalog-card.mundo-da-informatica:nth-child(n) { grid-column: span 6; }
+  .catalog-card.largo, .catalog-grid[data-n="3"] .largo { grid-column: 1 / -1; }
+  .card-art { height: 50cqw; }
+  .largo .card-art { height: 58cqw; }
+  .catalog-grid[data-n="1"] .card-art, .catalog-grid[data-n="3"] .card-art { height: 58cqw; }
   .resource-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -804,17 +707,17 @@ body:has(#viewer[open]) {
   }
 
   .spotlight {
-    background: radial-gradient(ellipse at 68% 85%, #6d44ce, transparent 55%), #1c1738;
+    background: radial-gradient(ellipse at 68% 28%, #6d44ce, transparent 55%), #1c1738;
   }
 
   .spotlight-copy {
-    padding: 1.8rem 1.5rem 0;
+    padding: 1.4rem 1.5rem 1.8rem;
   }
 
   .spotlight-art {
-    padding: 0;
-    margin: 1.3rem auto 1.65rem;
-    width: min(86%, 460px);
+    order: -1;
+    height: 58cqw;
+    padding: 1.2rem 0 0;
   }
 
   .spotlight h3 {
@@ -869,9 +772,26 @@ body:has(#viewer[open]) {
     grid-template-columns: minmax(0, 1fr);
     gap: 1.15rem;
   }
-  .catalog-grid .catalog-card:nth-child(n), .catalog-grid[data-n] .catalog-card:nth-child(n) { grid-column: 1 / -1; }
-  .catalog-card.alto .card-art, .catalog-grid[data-n] .catalog-card .card-art { height: 220px; }
-  .catalog-card.mandato .card-art { height: 270px; }
+  .catalog-grid .catalog-card.catalog-card.catalog-card { grid-column: 1 / -1; }
+
+  /* No celular, projeto que também tem tela de celular troca de aparelho */
+  .estreia { --i: 6.2rem; }
+  .estreia.celular .es-aparelho, .estreia[data-video-celular] .es-aparelho { width: auto; height: calc(100% - 2.6rem); aspect-ratio: .4685; margin: 0; }
+  .estreia[data-video-celular] { --canto: 1.9rem; }
+  .estreia[data-video-celular] .es-corpo { padding: .4rem; }
+  .estreia[data-video-celular] .es-tela { border-radius: calc(var(--canto) - .32rem); }
+  .estreia[data-video-celular] :is(.es-barra, .es-aparelho::before) { display: none; }
+  .estreia.estreia[data-video-celular] .es-aparelho::before { display: none; }
+  .estreia.celular, .estreia[data-video-celular] { height: min(134vw, 33rem); }
+  .estreia.quadrado { height: 108vw; }
+  .estreia.tablet, .estreia.janela:not([data-video-celular]) { height: 74vw; }
+  .estreia.tablet { --r: 1.36; }
+  .estreia.tablet .es-tela > :is(img, video) { object-position: 0 50%; }
+  .estreia.janela:not([data-video-celular]) { --r: 1.3; }
+  .estreia.janela:not([data-video-celular]) .es-tela > :is(img, video) { object-position: 100% 50%; }
+  .card-art.card-art, .largo .card-art.card-art, .spotlight-art { height: auto; }
+  .product-visual > .estreia.estreia { aspect-ratio: auto; border-radius: 1.2rem; }
+  .product-visual > .estreia.aberta-uma { height: auto; }
 
   .catalog-card h3 {
     font-size: 1.4rem;
@@ -955,9 +875,7 @@ body:has(#viewer[open]) {
   .intro-copy .button { width: 100%; }
   .resource-grid dt { display: flex; align-items: center; gap: .65rem; }
   .resource-grid > div { padding: 1.1rem; }
-  .screen-tv { border-width: .25rem; }
-  .screen-phone { border-width: .18rem; }
-  .spotlight-copy { padding: 1.5rem 1.15rem 0; }
+  .spotlight-copy { padding: 1.2rem 1.15rem 1.4rem; }
   .resource-grid { grid-template-columns: 1fr; gap: 1.1rem; }
   .resource-grid dd { margin-top: .6rem; }
   .intro-copy p { font-size: 1rem; }

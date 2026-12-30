@@ -588,16 +588,6 @@ svg.mini-cilios, .tela svg.mini-cilios { width: 52px; height: 30px; stroke-width
 .frente p { margin-top: .7rem; font-size: .99rem; line-height: 1.6; color: #344e50; }
 .frente .exemplos { display: flex; flex-wrap: wrap; gap: .1rem 1rem; margin-top: .4rem; font-weight: 700; font-size: .94rem; }
 .exemplos a { display: inline-block; padding-block: .3rem; }
-.bases { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 5vw, 4.6rem); margin-top: clamp(2.4rem, 5vw, 4rem); padding-top: clamp(1.8rem, 3.5vw, 2.6rem); border-top: 1px solid #becfca; }
-.bases h3 { font-size: 1.25rem; }
-.bases ul { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem .6rem; margin: 1.2rem 0 0; padding: 0; list-style: none; }
-.bases ul li { display: grid; justify-items: start; gap: .45rem; font-size: .93rem; line-height: 1.35; }
-.bases svg { width: 1.45rem; height: 1.45rem; color: var(--teal); }
-.bases dl { margin-top: 1rem; }
-.bases dl div { display: grid; grid-template-columns: auto minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: .9rem; padding: .42rem 0; }
-.bases dl svg { width: 1.2rem; height: 1.2rem; }
-.bases dt { font-weight: 700; letter-spacing: -.015em; }
-.bases dd { color: #46605f; }
 
 /* Como funciona */
 .processo { color: #f4fffc; background: radial-gradient(ellipse 70% 90% at 50% 100%, #0c3c40, transparent 80%), var(--night); }
@@ -638,6 +628,7 @@ svg.mini-cilios, .tela svg.mini-cilios { width: 52px; height: 30px; stroke-width
 .ajuda-ideia li { position: relative; padding-left: 1.7rem; color: #344e50; }
 .ajuda-ideia li::before { content: ""; position: absolute; left: .2rem; top: .42em; width: .82rem; height: .46rem; border: solid var(--teal); border-width: 0 0 2px 2px; rotate: -45deg; }
 .orcamento-texto .direto { font-size: 1rem; }
+.direto a { white-space: nowrap; }
 .orcamento-texto .direto a { font-weight: 700; }
 .form-orcamento { display: grid; gap: 1.35rem; padding: clamp(1.3rem, 3vw, 2.3rem); border-radius: 1.5rem; background: #fff; border: 1px solid var(--line); }
 .form-orcamento fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
@@ -669,6 +660,9 @@ svg.mini-cilios, .tela svg.mini-cilios { width: 52px; height: 30px; stroke-width
 .info-list dt svg { width: 1.1rem; height: 1.1rem; color: var(--teal); }
 
 @media (max-width: 1140px) {
+  .placa h3 { font-size: 1.02rem; gap: .45rem; }
+  .placa h3 svg { width: 1.2rem; height: 1.2rem; }
+  .placa-corpo { padding-inline: 1.05rem; }
   .hero-frame { grid-template-columns: minmax(0, 1fr); padding-block: clamp(2.6rem, 6vw, 4rem); }
   .hero-content { max-width: 44rem; }
   .oficina { max-width: 760px; margin-inline: auto; }
@@ -684,10 +678,10 @@ svg.mini-cilios, .tela svg.mini-cilios { width: 52px; height: 30px; stroke-width
   .negocios small { display: none; }
   .central { grid-template-columns: 1fr 1fr; grid-auto-flow: row; grid-template-rows: none; align-items: start; gap: 2.2rem 2.4rem; }
   .miolo { grid-row: auto; grid-column: 1 / -1; order: -1; width: min(70%, 300px); justify-self: center; }
-  .bases { grid-template-columns: 1fr; }
   .orcamento-grid { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 860px) {
+  .placa h3 { font-size: 1.4rem; gap: .65rem; }
   .varal-caixa { margin-top: 4.4rem; }
   .varal { grid-template-columns: minmax(0, 1fr); gap: 3.1rem; width: min(100% - 3.2rem, 27rem); margin-inline: auto; }
   .placa:nth-child(n) { margin-top: 0; }
@@ -761,9 +755,6 @@ svg.mini-cilios, .tela svg.mini-cilios { width: 52px; height: 30px; stroke-width
   .fluxo { padding: 1rem .4rem; font-size: .74rem; } .fluxo i { width: 42px; height: 42px; } .fluxo::before { top: calc(1rem + 20px); }
   .registro { padding: .8rem .9rem; }
   .central { grid-template-columns: 1fr; gap: 1.9rem; }
-  .bases ul { grid-template-columns: repeat(2, 1fr); gap: .9rem; }
-  .bases ul li { display: flex; align-items: center; gap: .65rem; }
-  .bases dl div { grid-template-columns: auto 1fr; } .bases dd { grid-column: 2; margin-top: -.7rem; font-size: .93rem; }
 }
 @media (max-width: 480px) {
   .hero .hero-actions { gap: .5rem; flex-wrap: nowrap; } .hero .hero-actions .button { flex: 1 1 auto; padding-inline: .6rem; gap: .45rem; font-size: clamp(.78rem, 3.6vw, .9rem); white-space: nowrap; }

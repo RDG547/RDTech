@@ -193,13 +193,13 @@ float e=1.5/uR;o=vec4(mix(t,c,smoothstep(1.-e,1.+e,l)),1.);}`;
   if (form) {
     const zap = (form.dataset.whatsapp || "").replace(/\D/g, ""), email = form.dataset.email, estado = um(".form-estado"), botao = um("[type=submit] span", form), copia = um("[data-copiar] span", form);
     if (zap) botao.textContent = "Enviar pelo WhatsApp";
-    const texto = () => { const d = new FormData(form), v = n => String(d.get(n) || "").trim(); return `Olá! Quero um orçamento da RDTech.\n\nTipo de projeto: ${d.getAll("tipo").join(", ") || "Ainda não sei"}\nNome: ${v("nome")}\nNegócio: ${v("negocio") || "Não informado"}\nResponder em: ${v("retorno")}\n\nO que preciso:\n${v("ideia")}`; };
+    const texto = () => { const d = new FormData(form), v = n => String(d.get(n) || "").trim(); return `Olá! Quero um orçamento da RDTech.\n\nTipo de projeto: ${d.getAll("tipo").join(", ") || "Ainda não sei"}\nNome: ${v("nome")}\nNegócio: ${v("negocio") || "Não informado"}${v("retorno") && `\nResponder em: ${v("retorno")}`}\n\nO que preciso:\n${v("ideia")}`; };
     form.addEventListener("submit", e => {
       e.preventDefault(); const t = texto();
       if (zap) open(`https://wa.me/${zap}?text=${encodeURIComponent(t)}`, "_blank", "noopener"); else location.href = `mailto:${email}?subject=${encodeURIComponent("Pedido de orçamento")}&body=${encodeURIComponent(t.replace(/\n/g, "\r\n"))}`;
-      estado.hidden = false; um("p", estado).textContent = zap ? "O WhatsApp abriu com o pedido pronto. Falta só tocar em enviar." : `Seu aplicativo de e-mail abriu com o pedido pronto. Falta só enviar. Se nada abriu, copie o pedido e mande para ${email}.`;
+      estado.hidden = false; um("p", estado).textContent = zap ? "O WhatsApp abriu com o pedido pronto. Falta só tocar em enviar. Se nada abriu, copie o pedido e mande para (21) 97879-4705." : `Seu aplicativo de e-mail abriu com o pedido pronto. Falta só enviar. Se nada abriu, copie o pedido e mande para ${email}.`;
     });
-    um("[data-copiar]").addEventListener("click", async () => { if (!form.reportValidity()) return; const b = copia; try { await navigator.clipboard.writeText(texto()); b.textContent = "Pedido copiado"; } catch { b.textContent = "Não deu para copiar"; } estado.hidden = false; um("p", estado).textContent = `Cole a mensagem num e-mail para ${email}.`; setTimeout(() => b.textContent = "Copiar o pedido", 3200); });
+    um("[data-copiar]").addEventListener("click", async () => { if (!form.reportValidity()) return; const b = copia; try { await navigator.clipboard.writeText(texto()); b.textContent = "Pedido copiado"; } catch { b.textContent = "Não deu para copiar"; } estado.hidden = false; um("p", estado).textContent = zap ? "Cole a mensagem na conversa do WhatsApp (21) 97879-4705." : `Cole a mensagem num e-mail para ${email}.`; setTimeout(() => b.textContent = "Copiar o pedido", 3200); });
     const p = new URLSearchParams(location.search).get("projeto"); if (p) { const i = todos("[name=tipo]", form).find(q => q.dataset.chave === p); if (i) i.checked = true; }
   }
 })();

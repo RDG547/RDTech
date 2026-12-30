@@ -126,7 +126,6 @@
       products.forEach(item => item.hidden = !visible.includes(item));
       // O destaque ocupa a linha toda; o resto se divide conforme a quantidade.
       const cards = visible.filter(item => item.classList.contains("catalog-card")).length;
-      grid.classList.toggle("single", cards === 1);
       if (category === "todos") delete grid.dataset.n; else grid.dataset.n = cards;
       one("#product-count").textContent = visible.length === 1 ? "1 projeto" : visible.length + " projetos";
       const bounds = visible.map(item => item.getBoundingClientRect());
